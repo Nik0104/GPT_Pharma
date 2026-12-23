@@ -10,13 +10,24 @@
     "title": "Aspirin Pellets",
     "subtitle": "Pellet-based pharmaceutical ingredient for oral dosage formulation applications."
   },
-  "overview": "Aspirin, also known as acetylsalicylic acid, is a non-steroidal anti-inflammatory drug (NSAID) with analgesic, antipyretic and antiplatelet properties. Its pharmacological activity is primarily associated with the inhibition of cyclooxygenase enzymes and the resulting reduction in prostaglandin and thromboxane synthesis. Aspirin pellets provide a multiparticulate format for incorporation into suitable oral pharmaceutical dosage forms.",
-  "therapeuticApplication": "Aspirin is used in pharmaceutical formulations for its analgesic, antipyretic, anti-inflammatory and antiplatelet effects. Its action involves irreversible inhibition of cyclooxygenase enzymes, affecting prostaglandin and thromboxane production.",
-  "formulation": "Aspirin is susceptible to hydrolysis in the presence of moisture. Formulation development therefore requires consideration of moisture control, ingredient compatibility and stability throughout processing and storage. Pellet-based formulations may be designed for incorporation into different oral dosage forms, depending on the intended release characteristics.",
-  "strengths": [
-    "45%",
-    "60%"
-  ],
+
+    "overview": {
+          "heading": "Understanding Aspirin",
+         "description": "Aspirin, also known as acetylsalicylic acid, is a non-steroidal anti-inflammatory drug (NSAID)..."
+    },
+
+    "therapeuticApplication": {
+      "heading": "Therapeutic Application",
+      "description": "Aspirin is used in pharmaceutical formulations for its analgesic, antipyretic, anti-inflammatory and antiplatelet effects..."
+    },
+    "formulation": {
+      "heading": "Formulation & Drug Delivery Considerations",
+      "description": "Aspirin is susceptible to hydrolysis in the presence of moisture..."
+        },
+    "strengths": [
+      "45%",
+      "60%"
+    ],
   "pharmacopoeia": [
     "IH"
   ],

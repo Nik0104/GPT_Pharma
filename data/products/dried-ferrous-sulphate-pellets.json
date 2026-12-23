@@ -10,12 +10,26 @@
     "title": "Dried Ferrous Sulphate Pellets",
     "subtitle": "Pellet-based iron ingredient for pharmaceutical oral dosage formulation applications."
   },
-  "overview": "Ferrous sulphate is an iron salt widely used as an active ingredient in oral iron formulations. Iron is an essential mineral involved in haemoglobin formation and oxygen transport. Dried ferrous sulphate provides an ingredient option for pharmaceutical formulations where iron supplementation is the intended application. Pellet-based delivery offers a multiparticulate format for incorporation into suitable oral dosage forms.",
-  "therapeuticApplication": "Ferrous sulphate is used in pharmaceutical formulations designed to provide iron. Iron is required for haemoglobin synthesis and normal red blood cell production. Ferrous sulphate is commonly incorporated into oral dosage forms developed for iron supplementation.",
-  "formulation": "Formulation development involving ferrous sulphate requires consideration of moisture exposure, oxidation, compatibility and storage stability. The physical and chemical characteristics of the ingredient are relevant to processing and the development of consistent oral dosage forms. The listed pellet strength should not be interpreted as elemental iron content unless confirmed by the product specification.",
+
+  "overview": {
+    "heading": "Understanding Dried Ferrous Sulphate Pellets",
+    "description": "Ferrous sulphate is an iron salt widely used as an active ingredient in oral iron formulations. Iron is an essential mineral involved in haemoglobin formation and oxygen transport. Dried ferrous sulphate provides an ingredient option for pharmaceutical formulations where iron supplementation is the intended application. Pellet-based delivery offers a multiparticulate format for incorporation into suitable oral dosage forms."
+  },
+
+  "therapeuticApplication": {
+    "heading": "Therapeutic Application",
+    "description": "Ferrous sulphate is used in pharmaceutical formulations designed to provide iron. Iron is required for haemoglobin synthesis and normal red blood cell production. Ferrous sulphate is commonly incorporated into oral dosage forms developed for iron supplementation."
+  },
+
+  "formulation": {
+    "heading": "Formulation & Drug Delivery Considerations",
+    "description": "Formulation development involving ferrous sulphate requires consideration of moisture exposure, oxidation, compatibility and storage stability. The physical and chemical characteristics of the ingredient are relevant to processing and the development of consistent oral dosage forms. The listed pellet strength should not be interpreted as elemental iron content unless confirmed by the product specification."
+  },
+
   "strengths": [
     "55%"
   ],
+
   "pharmacopoeia": [
     "IH"
   ],

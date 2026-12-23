@@ -10,12 +10,26 @@
     "title": "Rabeprazole Pellets",
     "subtitle": "Pharmaceutical pellet formulation for oral dosage applications involving acid suppression therapy."
   },
-  "overview": "Rabeprazole is a proton pump inhibitor (PPI) used in acid-related gastrointestinal conditions. It acts by inhibiting the gastric proton pump, reducing the secretion of gastric acid. Rabeprazole is acid-sensitive, making appropriate protection an important consideration in the development of oral solid dosage forms. Pellet-based formulations provide a multiparticulate platform for developing modified-release and gastro-resistant oral products.",
-  "therapeuticApplication": "Rabeprazole is used in the management of acid-related gastrointestinal disorders, including gastroesophageal reflux disease (GERD), peptic ulcer disease and other conditions associated with excessive gastric acid secretion. Its mechanism involves inhibition of the gastric H+/K+-ATPase enzyme system.",
-  "formulation": "Rabeprazole is sensitive to acidic conditions. Formulation development therefore requires consideration of drug protection, stability and the intended release profile. Gastro-resistant approaches are commonly considered for oral formulations containing acid-sensitive proton pump inhibitors. The precise formulation and manufacturing technology for this product should be confirmed against the company's technical documentation.",
-  "strengths": [
-    "15%"
-  ],
+
+"overview": {
+  "heading": "Understanding Rabeprazole Pellets",
+  "description": "Rabeprazole is a proton pump inhibitor (PPI) used in acid-related gastrointestinal conditions. It acts by inhibiting the gastric proton pump, reducing the secretion of gastric acid. Rabeprazole is acid-sensitive, making appropriate protection an important consideration in the development of oral solid dosage forms. Pellet-based formulations provide a multiparticulate platform for developing modified-release and gastro-resistant oral products."
+},
+
+"therapeuticApplication": {
+  "heading": "Therapeutic Application",
+  "description": "Rabeprazole is used in the management of acid-related gastrointestinal disorders, including gastroesophageal reflux disease (GERD), peptic ulcer disease and other conditions associated with excessive gastric acid secretion. Its mechanism involves inhibition of the gastric H+/K+-ATPase enzyme system."
+},
+
+"formulation": {
+  "heading": "Formulation & Drug Delivery Considerations",
+  "description": "Rabeprazole is sensitive to acidic conditions. Formulation development therefore requires consideration of drug protection, stability and the intended release profile. Gastro-resistant approaches are commonly considered for oral formulations containing acid-sensitive proton pump inhibitors. The precise formulation and manufacturing technology for this product should be confirmed against the company's technical documentation."
+},
+
+"strengths": [
+  "15%"
+],
+
   "pharmacopoeia": [
     "USP",
     "BP",

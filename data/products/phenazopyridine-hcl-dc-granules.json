@@ -10,12 +10,26 @@
     "title": "Phenazopyridine HCl DC Granules",
     "subtitle": "Direct-compressible granule formulation for pharmaceutical oral solid dosage applications."
   },
-  "overview": "Phenazopyridine hydrochloride is a urinary tract analgesic used for its local symptomatic pain-relieving effect within the urinary tract. It is used in pharmaceutical formulations intended to relieve discomfort associated with urinary tract irritation. Direct-compressible granules provide a formulation intermediate intended for incorporation into suitable tablet manufacturing processes.",
-  "therapeuticApplication": "Phenazopyridine hydrochloride is used for symptomatic relief of urinary tract discomfort, including pain, burning and irritation. Its action is primarily associated with a local analgesic effect on the urinary tract mucosa.",
-  "formulation": "Direct-compressible granules are developed as pharmaceutical intermediates for incorporation into tablet manufacturing processes. Relevant formulation considerations include flow properties, compressibility, content uniformity and compatibility with other tablet ingredients. The precise composition and manufacturing specifications should be established using the company's approved technical documentation.",
-  "strengths": [
-    "68%"
-  ],
+
+    "overview": {
+      "heading": "Understanding Phenazopyridine HCl DC Granules",
+      "description": "Phenazopyridine hydrochloride is a urinary tract analgesic used for its local symptomatic pain-relieving effect within the urinary tract. It is used in pharmaceutical formulations intended to relieve discomfort associated with urinary tract irritation. Direct-compressible granules provide a formulation intermediate intended for incorporation into suitable tablet manufacturing processes."
+    },
+
+    "therapeuticApplication": {
+      "heading": "Therapeutic Application",
+      "description": "Phenazopyridine hydrochloride is used for symptomatic relief of urinary tract discomfort, including pain, burning and irritation. Its action is primarily associated with a local analgesic effect on the urinary tract mucosa."
+    },
+
+    "formulation": {
+      "heading": "Formulation & Drug Delivery Considerations",
+      "description": "Direct-compressible granules are developed as pharmaceutical intermediates for incorporation into tablet manufacturing processes. Relevant formulation considerations include flow properties, compressibility, content uniformity and compatibility with other tablet ingredients. The precise composition and manufacturing specifications should be established using the company's approved technical documentation."
+    },
+
+    "strengths": [
+      "68%"
+    ],
+
   "pharmacopoeia": [
     "USP"
   ],

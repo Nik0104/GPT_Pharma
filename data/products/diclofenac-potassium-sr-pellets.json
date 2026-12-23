@@ -10,12 +10,26 @@
     "title": "Diclofenac Potassium SR Pellets",
     "subtitle": "Sustained-release pellet formulation under development for oral pharmaceutical applications."
   },
-  "overview": "Diclofenac potassium is a non-steroidal anti-inflammatory drug (NSAID) used for its analgesic and anti-inflammatory properties. It acts through inhibition of cyclooxygenase enzymes, reducing the production of prostaglandins involved in pain and inflammation. Sustained-release pellet development provides a multiparticulate approach for exploring controlled drug-release characteristics in oral dosage forms.",
-  "therapeuticApplication": "Diclofenac potassium is used in pharmaceutical formulations for the management of pain and inflammatory conditions. Its pharmacological action involves inhibition of prostaglandin synthesis through cyclooxygenase inhibition.",
-  "formulation": "Sustained-release formulation development involves evaluation of drug-release characteristics, dissolution behaviour, ingredient distribution and stability. The formulation design must be assessed against the intended release profile and dosage form requirements. Specific release mechanisms and performance parameters remain subject to product development and validation.",
-  "strengths": [
-    "30%"
-  ],
+
+      "overview": {
+        "heading": "Understanding Diclofenac Potassium SR Pellets",
+        "description": "Diclofenac potassium is a non-steroidal anti-inflammatory drug (NSAID) used for its analgesic and anti-inflammatory properties. It acts through inhibition of cyclooxygenase enzymes, reducing the production of prostaglandins involved in pain and inflammation. Sustained-release pellet development provides a multiparticulate approach for exploring controlled drug-release characteristics in oral dosage forms."
+      },
+
+      "therapeuticApplication": {
+        "heading": "Therapeutic Application",
+        "description": "Diclofenac potassium is used in pharmaceutical formulations for the management of pain and inflammatory conditions. Its pharmacological action involves inhibition of prostaglandin synthesis through cyclooxygenase inhibition."
+      },
+
+      "formulation": {
+        "heading": "Formulation & Drug Delivery Considerations",
+        "description": "Sustained-release formulation development involves evaluation of drug-release characteristics, dissolution behaviour, ingredient distribution and stability. The formulation design must be assessed against the intended release profile and dosage form requirements. Specific release mechanisms and performance parameters remain subject to product development and validation."
+      },
+
+      "strengths": [
+        "30%"
+      ],
+
   "pharmacopoeia": [],
   "technicalInformation": [
     {

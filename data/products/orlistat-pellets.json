@@ -10,12 +10,26 @@
     "title": "Orlistat Pellets",
     "subtitle": "Pellet-based pharmaceutical ingredient for oral dosage formulation applications."
   },
-  "overview": "Orlistat is a gastrointestinal lipase inhibitor used in pharmaceutical formulations for weight-management applications. It acts locally within the gastrointestinal tract by inhibiting gastric and pancreatic lipases, reducing the breakdown and absorption of dietary fats. Orlistat is a poorly water-soluble compound, making solubility, dissolution and formulation performance important considerations during pharmaceutical development.",
-  "therapeuticApplication": "Orlistat acts by inhibiting gastrointestinal lipases responsible for the digestion of dietary triglycerides. This reduces the hydrolysis of dietary fats into absorbable components. Its pharmacological action occurs primarily within the gastrointestinal tract.",
-  "formulation": "Orlistat formulation development requires consideration of its low aqueous solubility, physical properties and compatibility with formulation components. Pellet-based systems provide a multiparticulate format for incorporation into suitable oral dosage forms. Formulation development should evaluate content uniformity, dissolution behaviour and stability. Specific formulation technologies and performance characteristics should be confirmed through the company's technical documentation.",
-  "strengths": [
-    "50%"
-  ],
+
+"overview": {
+  "heading": "Understanding Orlistat Pellets",
+  "description": "Orlistat is a gastrointestinal lipase inhibitor used in pharmaceutical formulations for weight-management applications. It acts locally within the gastrointestinal tract by inhibiting gastric and pancreatic lipases, reducing the breakdown and absorption of dietary fats. Orlistat is a poorly water-soluble compound, making solubility, dissolution and formulation performance important considerations during pharmaceutical development."
+},
+
+"therapeuticApplication": {
+  "heading": "Therapeutic Application",
+  "description": "Orlistat acts by inhibiting gastrointestinal lipases responsible for the digestion of dietary triglycerides. This reduces the hydrolysis of dietary fats into absorbable components. Its pharmacological action occurs primarily within the gastrointestinal tract."
+},
+
+"formulation": {
+  "heading": "Formulation & Drug Delivery Considerations",
+  "description": "Orlistat formulation development requires consideration of its low aqueous solubility, physical properties and compatibility with formulation components. Pellet-based systems provide a multiparticulate format for incorporation into suitable oral dosage forms. Formulation development should evaluate content uniformity, dissolution behaviour and stability. Specific formulation technologies and performance characteristics should be confirmed through the company's technical documentation."
+},
+
+"strengths": [
+  "50%"
+],
+
   "pharmacopoeia": [
     "USP",
     "IH"

@@ -10,14 +10,28 @@
     "title": "Dexlansoprazole DDR Pellets",
     "subtitle": "Dual delayed-release pellet formulation under development for oral pharmaceutical applications."
   },
-  "overview": "Dexlansoprazole is a proton pump inhibitor (PPI) used in the management of acid-related gastrointestinal conditions. It is the R-enantiomer of lansoprazole and acts by inhibiting the gastric proton pump responsible for acid secretion. Dexlansoprazole is associated with a dual delayed-release delivery approach, in which two drug-release phases are designed to provide different release timings.",
-  "therapeuticApplication": "Dexlansoprazole is used in pharmaceutical formulations for the management of gastroesophageal reflux disease (GERD) and related acid-associated conditions. Its mechanism of action involves inhibition of the gastric H+/K+-ATPase proton pump.",
-  "formulation": "Dual delayed-release (DDR) formulation development involves designing two distinct release phases. The development of dexlansoprazole dosage forms requires consideration of acid protection, release timing, dissolution behaviour and stability. The exact release architecture and formulation technology for this product should be confirmed through the company's development documentation.",
-  "strengths": [
-    "17%",
-    "20%",
-    "22.5%"
-  ],
+
+    "overview": {
+      "heading": "Understanding Dexlansoprazole DDR Pellets",
+      "description": "Dexlansoprazole is a proton pump inhibitor (PPI) used in the management of acid-related gastrointestinal conditions. It is the R-enantiomer of lansoprazole and acts by inhibiting the gastric proton pump responsible for acid secretion. Dexlansoprazole is associated with a dual delayed-release delivery approach, in which two drug-release phases are designed to provide different release timings."
+    },
+
+    "therapeuticApplication": {
+      "heading": "Therapeutic Application",
+      "description": "Dexlansoprazole is used in pharmaceutical formulations for the management of gastroesophageal reflux disease (GERD) and related acid-associated conditions. Its mechanism of action involves inhibition of the gastric H+/K+-ATPase proton pump."
+    },
+
+    "formulation": {
+      "heading": "Formulation & Drug Delivery Considerations",
+      "description": "Dual delayed-release (DDR) formulation development involves designing two distinct release phases. The development of dexlansoprazole dosage forms requires consideration of acid protection, release timing, dissolution behaviour and stability. The exact release architecture and formulation technology for this product should be confirmed through the company's development documentation."
+    },
+
+    "strengths": [
+      "17%",
+      "20%",
+      "22.5%"
+    ],
+
   "pharmacopoeia": [],
   "technicalInformation": [
     {

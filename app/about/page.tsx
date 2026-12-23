@@ -239,7 +239,7 @@ export default function AboutPage() {
 
                 <div className={styles.expertiseInfo}>
                   <h3>{item.title}</h3>
-                  <p>{item.description}</p>
+                  <p>{item.short}</p>
                 </div>
 
                 <span className={styles.cardArrow}>↗</span>

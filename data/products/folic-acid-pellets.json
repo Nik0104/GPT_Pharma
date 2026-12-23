@@ -10,12 +10,26 @@
     "title": "Folic Acid Pellets",
     "subtitle": "Pellet-based pharmaceutical ingredient for oral vitamin and nutritional formulation applications."
   },
-  "overview": "Folic acid, also known as Vitamin B9, is a water-soluble vitamin involved in essential biological processes, including DNA synthesis, cell division and the formation of red blood cells. It is widely used as an active pharmaceutical ingredient in oral vitamin supplements and pharmaceutical formulations. Pellet-based delivery provides a multiparticulate format for incorporation into suitable oral dosage forms.",
-  "therapeuticApplication": "Folic acid is used in pharmaceutical and nutritional formulations to support normal folate levels. It plays an important role in nucleotide synthesis, cellular growth and red blood cell formation. It is incorporated into a range of oral dosage forms, including tablets and capsules.",
-  "formulation": "Folic acid pellet formulation requires consideration of content uniformity, ingredient stability and compatibility with other formulation components. Environmental conditions, including moisture, light and temperature, may be relevant during processing and storage. The final formulation approach should be evaluated according to the intended dosage form and product requirements.",
-  "strengths": [
-    "0.5%"
-  ],
+
+    "overview": {
+      "heading": "Understanding Folic Acid Pellets",
+      "description": "Folic acid, also known as Vitamin B9, is a water-soluble vitamin involved in essential biological processes, including DNA synthesis, cell division and the formation of red blood cells. It is widely used as an active pharmaceutical ingredient in oral vitamin supplements and pharmaceutical formulations. Pellet-based delivery provides a multiparticulate format for incorporation into suitable oral dosage forms."
+    },
+
+    "therapeuticApplication": {
+      "heading": "Therapeutic Application",
+      "description": "Folic acid is used in pharmaceutical and nutritional formulations to support normal folate levels. It plays an important role in nucleotide synthesis, cellular growth and red blood cell formation. It is incorporated into a range of oral dosage forms, including tablets and capsules."
+    },
+
+    "formulation": {
+      "heading": "Formulation & Drug Delivery Considerations",
+      "description": "Folic acid pellet formulation requires consideration of content uniformity, ingredient stability and compatibility with other formulation components. Environmental conditions, including moisture, light and temperature, may be relevant during processing and storage. The final formulation approach should be evaluated according to the intended dosage form and product requirements."
+    },
+
+    "strengths": [
+      "0.5%"
+    ],
+
   "pharmacopoeia": [
     "IH"
   ],

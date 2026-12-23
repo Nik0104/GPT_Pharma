@@ -10,13 +10,27 @@
     "title": "Diclofenac Sodium SR Pellets",
     "subtitle": "Sustained-release pellet formulation for pharmaceutical oral dosage applications."
   },
-  "overview": "Diclofenac sodium is a non-steroidal anti-inflammatory drug (NSAID) used in pharmaceutical formulations for the management of pain and inflammation. It acts primarily through inhibition of cyclooxygenase enzymes, reducing the synthesis of prostaglandins involved in inflammatory processes. Sustained-release pellet systems provide a multiparticulate platform for developing oral formulations with controlled drug-release characteristics.",
-  "therapeuticApplication": "Diclofenac sodium is used in pharmaceutical products intended for the management of inflammatory conditions and associated pain. Its pharmacological activity is associated with inhibition of prostaglandin synthesis through cyclooxygenase inhibition.",
-  "formulation": "Sustained-release diclofenac sodium pellet development involves consideration of release control, dissolution behaviour, drug distribution and formulation stability. The release profile is influenced by the formulation design and manufacturing approach. Specific release mechanisms, excipients and dissolution performance should be confirmed through the product's technical documentation.",
-  "strengths": [
-    "32%",
-    "33%"
-  ],
+
+    "overview": {
+      "heading": "Understanding Diclofenac Sodium SR Pellets",
+      "description": "Diclofenac sodium is a non-steroidal anti-inflammatory drug (NSAID) used in pharmaceutical formulations for the management of pain and inflammation. It acts primarily through inhibition of cyclooxygenase enzymes, reducing the synthesis of prostaglandins involved in inflammatory processes. Sustained-release pellet systems provide a multiparticulate platform for developing oral formulations with controlled drug-release characteristics."
+    },
+
+    "therapeuticApplication": {
+      "heading": "Therapeutic Application",
+      "description": "Diclofenac sodium is used in pharmaceutical products intended for the management of inflammatory conditions and associated pain. Its pharmacological activity is associated with inhibition of prostaglandin synthesis through cyclooxygenase inhibition."
+    },
+
+    "formulation": {
+      "heading": "Formulation & Drug Delivery Considerations",
+      "description": "Sustained-release diclofenac sodium pellet development involves consideration of release control, dissolution behaviour, drug distribution and formulation stability. The release profile is influenced by the formulation design and manufacturing approach. Specific release mechanisms, excipients and dissolution performance should be confirmed through the product's technical documentation."
+    },
+
+    "strengths": [
+      "32%",
+      "33%"
+    ],
+
   "pharmacopoeia": [
     "IH"
   ],
