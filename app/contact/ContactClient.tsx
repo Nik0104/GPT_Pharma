@@ -79,10 +79,12 @@ export default function ContactPage() {
       <main className={styles.contactPage}>
         {/* HERO */}
         <section className={styles.hero}>
+
           <div className={styles.heroImage} />
+        
           <div className={styles.heroOverlay} />
 
-          <div className={styles.heroContent}>
+          {/* <div className={styles.heroContent}>
             <span className={styles.eyebrow}>
               CONNECT WITH GPT PHARMA
             </span>
@@ -101,7 +103,7 @@ export default function ContactPage() {
             <a href="#business-enquiry" className={styles.heroButton}>
               Start an Enquiry <span>↗</span>
             </a>
-          </div>
+          </div> */}
 
           <div className={styles.heroBottom}>
             <span>PHARMACEUTICAL EXCELLENCE</span>
@@ -166,7 +168,7 @@ export default function ContactPage() {
             </div>
 
             <div className={styles.sideDecoration}>
-              GPT <span>PHARMA</span>
+              GPT <span>PHARMACEUTICALS</span>
             </div>
           </div>
 
@@ -178,7 +180,8 @@ export default function ContactPage() {
               </span>
             </div>
 
-              <form className={styles.form} onSubmit={handleSubmit}>              <div className={styles.fieldGrid}>
+              <form className={styles.form} onSubmit={handleSubmit}>   
+               <div className={styles.fieldGrid}>
                 <div className={styles.field}>
                   <label htmlFor="fullName">
                     Full Name *

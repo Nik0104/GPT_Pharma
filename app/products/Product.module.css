@@ -449,46 +449,190 @@
   }
 }
 
+
+/* =========================================
+   DARK DEVELOPMENT PORTFOLIO
+========================================= */
+
 .developmentSection {
-  margin-top: 110px;
-  padding-top: 75px;
-  border-top: 1px solid #e3e8f2;
+  position: relative;
+  margin-top: 100px;
+  padding: 85px 6%;
+  overflow: hidden;
+  border: 1px solid rgba(120, 150, 255, 0.12);
+  border-radius: 14px;
+  background:
+    radial-gradient(
+      circle at 90% 5%,
+      rgba(50, 75, 210, 0.22),
+      transparent 32%
+    ),
+    linear-gradient(135deg, #081332 0%, #101b4b 55%, #14266a 100%);
+  color: #ffffff;
 }
+
+/* Section heading */
+
+.developmentSection .sectionLabel {
+  color: #9eafff;
+}
+
+.developmentSection .sectionHeading {
+  align-items: flex-end;
+  margin-bottom: 45px;
+}
+
+.developmentSection .sectionHeading h2 {
+  color: #ffffff;
+}
+
+.developmentSection .sectionHeading > p {
+  color: #b9c5e5;
+}
+
+/* Development product grid */
 
 .developmentGrid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  gap: 24px;
 }
+
+/* Individual cards */
 
 .developmentGrid .productCard {
-  background: #f8f9fd;
+  position: relative;
+  min-height: 255px;
+  padding: 27px;
+  border: 1px solid rgba(157, 177, 255, 0.2);
+  border-radius: 9px;
+  background: linear-gradient(
+    145deg,
+    rgba(31, 48, 99, 0.94),
+    rgba(21, 36, 79, 0.98)
+  );
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
 }
 
+.developmentGrid .productCard:hover {
+  transform: translateY(-5px);
+  border-color: #718aff;
+  background: linear-gradient(
+    145deg,
+    #243b7d,
+    #192c63
+  );
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.25),
+    0 0 20px rgba(83, 107, 255, 0.12);
+}
+
+/* Card number */
+
+.developmentGrid .productNumber {
+  color: #9baedc;
+}
+
+/* Product category */
+
+.developmentGrid .productCategory {
+  color: #91aaff;
+}
+
+/* Product name */
+
+.developmentGrid .productInfo h3 {
+  color: #ffffff;
+}
+
+/* Strength and technical details */
+
+.developmentGrid .productDetails {
+  border-top-color: rgba(190, 205, 255, 0.16);
+  border-bottom-color: rgba(190, 205, 255, 0.16);
+}
+
+.developmentGrid .productDetails span {
+  color: #a5b4d7;
+}
+
+.developmentGrid .productDetails strong {
+  color: #f0f3ff;
+}
+
+/* Development status */
+
+.developmentGrid .pendingStatus {
+  background: rgba(130, 157, 255, 0.15);
+  color: #c3d0ff;
+  border: 1px solid rgba(157, 177, 255, 0.2);
+}
+
+/* Product links */
+
+.developmentGrid .enquiryLink {
+  color: #a9baff;
+}
+
+.developmentGrid .enquiryLink:hover {
+  color: #ffffff;
+}
+
+/* Disclaimer */
+
+.developmentSection .portfolioDisclaimer {
+  border-left-color: #718aff;
+  background: rgba(255, 255, 255, 0.055);
+  color: #b9c5e5;
+}
+
+/* Tablet */
+
 @media (max-width: 1000px) {
+  .developmentSection {
+    padding: 65px 5%;
+  }
+
   .developmentGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
   }
 }
+
+/* Mobile */
 
 @media (max-width: 650px) {
   .developmentSection {
     margin-top: 75px;
-    padding-top: 55px;
+    padding: 50px 6%;
+    border-radius: 9px;
+  }
+
+  .developmentSection .sectionHeading {
+    margin-bottom: 30px;
   }
 
   .developmentGrid {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .developmentGrid .productCard {
+    min-height: 235px;
+    padding: 23px;
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .developmentGrid .productCard {
+    transition: none;
+  }
 
-.portfolioDisclaimer {
-  margin-top: 35px;
-  padding: 18px 20px;
-  border-left: 3px solid #1727f5;
-  background: #f5f7ff;
-  color: #63747a;
-  font-size: 12px;
-  line-height: 1.8;
+  .developmentGrid .productCard:hover {
+    transform: none;
+  }
 }

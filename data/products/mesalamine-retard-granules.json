@@ -1,0 +1,62 @@
+
+{
+  "id": 4,
+  "name": "Mesalamine Retard Granules (Pellets)",
+  "slug": "mesalamine-retard-granules",
+  "category": "Ulcerative Colitis",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Under Compilation",
+  "hero": {
+    "eyebrow": "MODIFIED-RELEASE GRANULE FORMULATION",
+    "title": "Mesalamine Retard Granules",
+    "subtitle": "Multiparticulate formulation for modified-release oral pharmaceutical applications."
+  },
+  "overview": {
+    "heading": "Understanding Mesalamine Retard Granules",
+    "description": "Mesalamine, also known as 5-aminosalicylic acid or 5-ASA, is an anti-inflammatory agent used in the management of ulcerative colitis. Modified-release granule formulations are designed with consideration for the delivery of the active ingredient within the gastrointestinal tract. Release design is an important part of developing oral mesalamine formulations."
+  },
+  "therapeuticApplication": {
+    "heading": "Application in Ulcerative Colitis",
+    "description": "Mesalamine is used to manage ulcerative colitis, an inflammatory bowel disease affecting the lining of the colon and rectum. Its therapeutic action is primarily associated with local anti-inflammatory activity in the intestinal mucosa. The intended release characteristics depend on the specific formulation and dosage form."
+  },
+  "formulation": {
+    "heading": "Modified-Release Formulation",
+    "description": "Modified-release mesalamine formulations may use pH-responsive coatings, time-dependent release approaches or other formulation strategies to influence drug release within the gastrointestinal tract. The exact release mechanism and coating technology of GPT Pharmaceuticals' product are subject to technical confirmation."
+  },
+  "strengths": ["90%", "95%"],
+  "pharmacopoeia": ["IH"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Mesalamine"},
+    {"label": "Dosage Form", "value": "Retard Granules (Pellets)"},
+    {"label": "Therapeutic Category", "value": "Ulcerative Colitis"},
+    {"label": "Available Strengths", "value": "90%, 95%"},
+    {"label": "Pharmacopoeial Reference", "value": "IH"},
+    {"label": "Documentation Status", "value": "Under Compilation"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Release Location",
+      "description": "The intended gastrointestinal release location is an important consideration in mesalamine formulation design."
+    },
+    {
+      "title": "pH-Responsive Behaviour",
+      "description": "pH-dependent release systems are among the approaches used in certain oral mesalamine formulations."
+    },
+    {
+      "title": "Drug Stability",
+      "description": "Stability during manufacturing, storage and gastrointestinal transit is important to formulation development."
+    },
+    {
+      "title": "Release Performance",
+      "description": "Dissolution testing is used to characterize release behaviour under defined test conditions."
+    }
+  ],
+  "seo": {
+    "title": "Mesalamine Retard Granules | GPT Pharmaceuticals",
+    "description": "Explore GPT Pharmaceuticals' Mesalamine Retard Granules in 90% and 95% strengths for modified-release oral formulation applications."
+  },
+  "relatedProducts": [
+    "itraconazole-pellets",
+    "omeprazole-pellets"
+  ]
+}

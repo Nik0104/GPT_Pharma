@@ -1,0 +1,62 @@
+
+{
+  "id": 6,
+  "name": "Venlafaxine HCl SR Pellets",
+  "slug": "venlafaxine-hcl-sr-pellets",
+  "category": "Antidepressant",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Under Compilation",
+  "hero": {
+    "eyebrow": "SUSTAINED-RELEASE PELLET FORMULATION",
+    "title": "Venlafaxine HCl SR Pellets",
+    "subtitle": "Multiparticulate sustained-release formulation for oral pharmaceutical applications."
+  },
+  "overview": {
+    "heading": "Understanding Venlafaxine HCl SR Pellets",
+    "description": "Venlafaxine hydrochloride is a serotonin-norepinephrine reuptake inhibitor (SNRI) used in the treatment of major depressive disorder and certain anxiety disorders. Sustained-release pellet formulations provide a multiparticulate platform for developing oral dosage forms with controlled drug-release characteristics. The formulation approach requires consideration of release behaviour, dissolution and product stability."
+  },
+  "therapeuticApplication": {
+    "heading": "Application in Mental Health Formulations",
+    "description": "Venlafaxine is used in the treatment of major depressive disorder and selected anxiety disorders. It acts by inhibiting the reuptake of serotonin and norepinephrine in the central nervous system. The active ingredient is incorporated into oral dosage forms designed to deliver the intended dose and release characteristics."
+  },
+  "formulation": {
+    "heading": "Sustained-Release Formulation Design",
+    "description": "Sustained-release venlafaxine formulations are developed to control the release of the active ingredient over a defined period. Multiparticulate pellet systems can be used as a platform for oral dosage development. Specific release-controlling materials, dissolution targets and formulation parameters require product-specific technical verification."
+  },
+  "strengths": ["33%"],
+  "pharmacopoeia": ["USP"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Venlafaxine Hydrochloride"},
+    {"label": "Dosage Form", "value": "Sustained-Release Pellets"},
+    {"label": "Therapeutic Category", "value": "Antidepressant"},
+    {"label": "Available Strength", "value": "33%"},
+    {"label": "Pharmacopoeial Reference", "value": "USP"},
+    {"label": "Documentation Status", "value": "Under Compilation"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Controlled Release",
+      "description": "The intended release profile is an important factor in sustained-release venlafaxine formulation development."
+    },
+    {
+      "title": "Dissolution Behaviour",
+      "description": "Dissolution evaluation helps characterize the release of the active ingredient under specified test conditions."
+    },
+    {
+      "title": "Content Uniformity",
+      "description": "Uniform distribution of the active ingredient is an important consideration in multiparticulate product quality."
+    },
+    {
+      "title": "Product Stability",
+      "description": "Stability evaluation helps assess product quality throughout its proposed storage period."
+    }
+  ],
+  "seo": {
+    "title": "Venlafaxine HCl SR Pellets 33% | GPT Pharmaceuticals",
+    "description": "Explore GPT Pharmaceuticals' Venlafaxine HCl Sustained-Release Pellets, 33%, with USP pharmacopoeial reference."
+  },
+  "relatedProducts": [
+    "duloxetine-pellets",
+    "tamsulosin-hcl-sr-pellets"
+  ]
+}

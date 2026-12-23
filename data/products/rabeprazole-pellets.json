@@ -1,0 +1,81 @@
+{
+  "id": "rabeprazole-pellets",
+  "name": "Rabeprazole Pellets",
+  "slug": "rabeprazole-pellets",
+  "category": "Anti Ulcer",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Under Compilation",
+  "hero": {
+    "eyebrow": "PROTON PUMP INHIBITOR",
+    "title": "Rabeprazole Pellets",
+    "subtitle": "Pharmaceutical pellet formulation for oral dosage applications involving acid suppression therapy."
+  },
+  "overview": "Rabeprazole is a proton pump inhibitor (PPI) used in acid-related gastrointestinal conditions. It acts by inhibiting the gastric proton pump, reducing the secretion of gastric acid. Rabeprazole is acid-sensitive, making appropriate protection an important consideration in the development of oral solid dosage forms. Pellet-based formulations provide a multiparticulate platform for developing modified-release and gastro-resistant oral products.",
+  "therapeuticApplication": "Rabeprazole is used in the management of acid-related gastrointestinal disorders, including gastroesophageal reflux disease (GERD), peptic ulcer disease and other conditions associated with excessive gastric acid secretion. Its mechanism involves inhibition of the gastric H+/K+-ATPase enzyme system.",
+  "formulation": "Rabeprazole is sensitive to acidic conditions. Formulation development therefore requires consideration of drug protection, stability and the intended release profile. Gastro-resistant approaches are commonly considered for oral formulations containing acid-sensitive proton pump inhibitors. The precise formulation and manufacturing technology for this product should be confirmed against the company's technical documentation.",
+  "strengths": [
+    "15%"
+  ],
+  "pharmacopoeia": [
+    "USP",
+    "BP",
+    "IP"
+  ],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Rabeprazole Pellets"
+    },
+    {
+      "label": "API",
+      "value": "Rabeprazole"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Proton Pump Inhibitor"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Pellets"
+    },
+    {
+      "label": "Available Strength",
+      "value": "15%"
+    },
+    {
+      "label": "Pharmacopoeial Standards",
+      "value": "USP / BP / IP"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Under Compilation"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Acid Sensitivity",
+      "description": "Rabeprazole is susceptible to degradation in acidic environments, making drug protection an important formulation consideration."
+    },
+    {
+      "title": "Gastro-Resistant Design",
+      "description": "Gastro-resistant formulation approaches may be considered to protect acid-sensitive ingredients during gastric transit."
+    },
+    {
+      "title": "Stability",
+      "description": "Moisture, temperature and environmental conditions are important factors to evaluate during formulation development and storage."
+    },
+    {
+      "title": "Release Characteristics",
+      "description": "The intended release profile and dissolution behaviour need to be evaluated during product development."
+    }
+  ],
+  "seo": {
+    "title": "Rabeprazole Pellets 15% | GPT Pharmaceuticals",
+    "description": "Explore Rabeprazole Pellets 15% from GPT Pharmaceuticals, intended for pharmaceutical oral dosage formulation applications. USP, BP and IP references."
+  },
+  "relatedProducts": [
+    "omeprazole-pellets",
+    "esomeprazole-pellets",
+    "pantoprazole-pellets"
+  ]
+}

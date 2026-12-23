@@ -27,31 +27,28 @@ export const metadata: Metadata = {
 const expertise = [
   {
     number: "01",
-    title: "Pharmaceutical Pellets",
-    description:
-      "Specialized pharmaceutical pellet manufacturing with a focus on formulation expertise and advanced drug delivery systems.",
-    image: "/about/pellets.jpg",
+    title: "PELLETIZATION",
+    short: "Pharmaceutical Pellet Manufacturing",
   },
   {
     number: "02",
-    title: "Modified-Release Dosage Forms",
-    description:
-      "Expertise in modified-release oral dosage forms designed around specialized pharmaceutical formulation requirements.",
-    image: "/about/modified-release.jpg",
+    title: "DIRECT-COMPRESSIBLE GRANULATION",
+    short: "DC Granule Manufacturing",
   },
   {
     number: "03",
-    title: "Direct-Compressible Granules",
-    description:
-      "Specialized direct-compressible granule manufacturing capabilities for pharmaceutical applications.",
-    image: "/about/granules.jpg",
+    title: "TASTE MASKING",
+    short: "Taste-Masking Technologies",
   },
   {
     number: "04",
-    title: "Formulation Development",
-    description:
-      "Formulation development expertise supported by knowledge of pharmaceutical technologies and manufacturing processes.",
-    image: "/about/formulation.jpg",
+    title: "TABLETS",
+    short: "Tablet Manufacturing Capabilities",
+  },
+  {
+    number: "05",
+    title: "FORMULATION DEVELOPMENT",
+    short: "Pharmaceutical Formulation Development",
   },
 ];
 
@@ -233,21 +230,19 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className={styles.expertiseGrid}>
+          <div className={styles.expertiseList}>
             {expertise.map((item) => (
-              <article className={styles.expertiseCard} key={item.number}>
-                <div className={styles.expertiseImage}>
-                  <img src={item.image} alt={item.title} />
-                  <span className={styles.expertiseNumber}>
-                    {item.number}
-                  </span>
-                </div>
+              <article className={styles.expertiseRow} key={item.number}>
+                <span className={styles.expertiseNumber}>
+                  {item.number}
+                </span>
 
                 <div className={styles.expertiseInfo}>
                   <h3>{item.title}</h3>
                   <p>{item.description}</p>
-                  <span className={styles.cardArrow}>↗</span>
                 </div>
+
+                <span className={styles.cardArrow}>↗</span>
               </article>
             ))}
           </div>
@@ -319,36 +314,36 @@ export default function AboutPage() {
             </p>
 
             <div className={styles.qualityPoints}>
-              <div>
-                <span className={styles.qualityIcon}>01</span>
                 <div>
-                  <h3>WHO-GMP Certification</h3>
-                  <p>
-                    Applicable to select pellet formulations.
-                  </p>
+                  <span className={styles.qualityIcon}>01</span>
+                  <div>
+                    <h3>USFDA-Approved Module</h3>
+                    <p>
+                      Exclusively for Phenazopyridine HCl DC Granules (68%).
+                    </p>
+                  </div>
                 </div>
-              </div>
 
-              <div>
-                <span className={styles.qualityIcon}>02</span>
                 <div>
-                  <h3>USFDA-Approved Module</h3>
-                  <p>
-                    Exclusively for Phenazopyridine HCl DC Granules (68%).
-                  </p>
+                  <span className={styles.qualityIcon}>02</span>
+                  <div>
+                    <h3>GMP Certification</h3>
+                    <p>
+                      Manufacturing quality standards supported by applicable GMP certification.
+                    </p>
+                  </div>
                 </div>
-              </div>
 
-              <div>
-                <span className={styles.qualityIcon}>03</span>
                 <div>
-                  <h3>Quality-Driven Processes</h3>
-                  <p>
-                    Commitment to cGMP and regulatory compliance.
-                  </p>
+                  <span className={styles.qualityIcon}>03</span>
+                  <div>
+                    <h3>WHO-GMP Certification</h3>
+                    <p>
+                      Applicable to select pellet formulations.
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
 
             <Link href="/quality" className={styles.textLink}>
               Explore quality standards <span>↗</span>

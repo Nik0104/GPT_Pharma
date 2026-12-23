@@ -1,0 +1,61 @@
+
+{
+  "id": 3,
+  "name": "Tamsulosin HCl SR Pellets",
+  "slug": "tamsulosin-hcl-sr-pellets",
+  "category": "Prostatic Hypertrophy",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "SUSTAINED-RELEASE PELLET FORMULATION",
+    "title": "Tamsulosin HCl SR Pellets",
+    "subtitle": "Sustained-release multiparticulate formulation for oral pharmaceutical dosage applications."
+  },
+  "overview": {
+    "heading": "Understanding Tamsulosin HCl SR Pellets",
+    "description": "Tamsulosin hydrochloride is an alpha-1 adrenergic receptor antagonist used in the management of lower urinary tract symptoms associated with benign prostatic hyperplasia. Sustained-release pellet formulations provide a multiparticulate platform for incorporating the active ingredient into oral dosage forms. Release characteristics and formulation design are important considerations for this type of product."
+  },
+  "therapeuticApplication": {
+    "heading": "Application in Benign Prostatic Hyperplasia",
+    "description": "Tamsulosin acts primarily by relaxing smooth muscle in the prostate and bladder neck through selective alpha-1 adrenergic receptor blockade. This helps improve urinary flow and reduce symptoms associated with benign prostatic hyperplasia. It is not a treatment that reduces prostate size."
+  },
+  "formulation": {
+    "heading": "Sustained-Release Formulation",
+    "description": "Sustained-release formulations are designed to control the release of an active pharmaceutical ingredient over a defined period. Pellet-based systems can provide a multiparticulate approach to oral dosage development. Release-controlling formulation components and performance parameters must be confirmed against the product-specific technical documentation."
+  },
+  "strengths": ["0.16%", "0.2%"],
+  "pharmacopoeia": ["USP", "IH"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Tamsulosin Hydrochloride"},
+    {"label": "Dosage Form", "value": "Sustained-Release Pellets"},
+    {"label": "Therapeutic Category", "value": "Prostatic Hypertrophy"},
+    {"label": "Available Strengths", "value": "0.16%, 0.2%"},
+    {"label": "Pharmacopoeial References", "value": "USP / IH"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Release Control",
+      "description": "The release profile is an important consideration in sustained-release oral formulation development."
+    },
+    {
+      "title": "Dose Uniformity",
+      "description": "Uniform distribution of the active ingredient is an important quality consideration for multiparticulate dosage systems."
+    },
+    {
+      "title": "Dissolution Performance",
+      "description": "Dissolution evaluation helps characterize the release behaviour of the formulation."
+    },
+    {
+      "title": "Formulation Consistency",
+      "description": "Reproducibility of formulation and manufacturing parameters is important for consistent product quality."
+    }
+  ],
+  "seo": {
+    "title": "Tamsulosin HCl SR Pellets | GPT Pharmaceuticals",
+    "description": "Explore Tamsulosin HCl Sustained-Release Pellets in 0.16% and 0.2% strengths from GPT Pharmaceuticals."
+  },
+  "relatedProducts": [
+    "mebeverine-hcl-sr-pellets",
+    "venlafaxine-hcl-sr-pellets"
+  ]
+}

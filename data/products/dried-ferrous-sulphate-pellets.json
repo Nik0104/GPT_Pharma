@@ -1,0 +1,79 @@
+{
+  "id": "dried-ferrous-sulphate-pellets",
+  "name": "Dried Ferrous Sulphate Pellets",
+  "slug": "dried-ferrous-sulphate-pellets",
+  "category": "Minerals & Vitamins",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "IRON-BASED FORMULATION",
+    "title": "Dried Ferrous Sulphate Pellets",
+    "subtitle": "Pellet-based iron ingredient for pharmaceutical oral dosage formulation applications."
+  },
+  "overview": "Ferrous sulphate is an iron salt widely used as an active ingredient in oral iron formulations. Iron is an essential mineral involved in haemoglobin formation and oxygen transport. Dried ferrous sulphate provides an ingredient option for pharmaceutical formulations where iron supplementation is the intended application. Pellet-based delivery offers a multiparticulate format for incorporation into suitable oral dosage forms.",
+  "therapeuticApplication": "Ferrous sulphate is used in pharmaceutical formulations designed to provide iron. Iron is required for haemoglobin synthesis and normal red blood cell production. Ferrous sulphate is commonly incorporated into oral dosage forms developed for iron supplementation.",
+  "formulation": "Formulation development involving ferrous sulphate requires consideration of moisture exposure, oxidation, compatibility and storage stability. The physical and chemical characteristics of the ingredient are relevant to processing and the development of consistent oral dosage forms. The listed pellet strength should not be interpreted as elemental iron content unless confirmed by the product specification.",
+  "strengths": [
+    "55%"
+  ],
+  "pharmacopoeia": [
+    "IH"
+  ],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Dried Ferrous Sulphate Pellets"
+    },
+    {
+      "label": "API",
+      "value": "Ferrous Sulphate"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Iron Supplementation"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Pellets"
+    },
+    {
+      "label": "Available Strength",
+      "value": "55%"
+    },
+    {
+      "label": "Pharmacopoeial Reference",
+      "value": "IH"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Available"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Moisture Management",
+      "description": "Moisture exposure should be considered during manufacturing, packaging and storage to support ingredient quality."
+    },
+    {
+      "title": "Oxidation Control",
+      "description": "The oxidation sensitivity of iron-containing ingredients is an important consideration in formulation and storage."
+    },
+    {
+      "title": "Compatibility",
+      "description": "Interactions with excipients and other formulation components should be evaluated during product development."
+    },
+    {
+      "title": "Content Uniformity",
+      "description": "Consistent distribution of the iron ingredient is an important consideration in multiparticulate dosage forms."
+    }
+  ],
+  "seo": {
+    "title": "Dried Ferrous Sulphate Pellets 55% | GPT Pharmaceuticals",
+    "description": "Explore Dried Ferrous Sulphate Pellets 55% from GPT Pharmaceuticals for pharmaceutical oral iron formulation applications."
+  },
+  "relatedProducts": [
+    "folic-acid-pellets",
+    "pancreatin-pellets",
+    "omeprazole-pellets"
+  ]
+}

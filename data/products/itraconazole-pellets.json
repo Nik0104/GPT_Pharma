@@ -1,0 +1,104 @@
+
+{
+  "id": 2,
+  "name": "Itraconazole Pellets",
+  "slug": "itraconazole-pellets",
+  "category": "Antifungal",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+
+  "hero": {
+    "eyebrow": "SPECIALIZED PHARMACEUTICAL PELLETS",
+    "title": "Itraconazole Pellets",
+    "subtitle": "Specialized multiparticulate formulation solutions for oral antifungal dosage applications."
+  },
+
+  "overview": {
+    "heading": "Understanding Itraconazole Pellets",
+    "description": "Itraconazole is a triazole antifungal active pharmaceutical ingredient used in the treatment of various fungal infections. Itraconazole Pellets are multiparticulate pharmaceutical formulations designed for incorporation into oral dosage forms. The formulation of itraconazole requires particular attention because of its limited aqueous solubility and pH-dependent dissolution behaviour. Appropriate formulation development and process control are important considerations in achieving the intended product characteristics."
+  },
+
+  "therapeuticApplication": {
+    "heading": "Therapeutic Application",
+    "description": "Itraconazole is used in antifungal therapy for infections caused by susceptible fungal organisms. It acts by inhibiting fungal ergosterol synthesis, an important component of the fungal cell membrane. Its therapeutic applications include certain systemic and superficial fungal infections, depending on the clinical indication and prescribed dosage form. The active pharmaceutical ingredient is incorporated into oral formulations developed for the intended therapeutic application."
+  },
+
+  "formulation": {
+    "heading": "Formulation & Drug Delivery Considerations",
+    "description": "Itraconazole presents formulation challenges associated with low aqueous solubility and pH-dependent dissolution. Multiparticulate pellet systems provide a platform for incorporating the active pharmaceutical ingredient into oral dosage forms. Formulation development may consider factors such as drug distribution, dissolution behaviour, physical stability, excipient compatibility and the intended release characteristics. The specific formulation technology and manufacturing process for this product can be provided following technical confirmation."
+  },
+
+  "strengths": [
+    "20%",
+    "22%",
+    "40%",
+    "44%"
+  ],
+
+  "pharmacopoeia": [
+    "USP",
+    "BP",
+    "IP"
+  ],
+
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Itraconazole Pellets"
+    },
+    {
+      "label": "Active Pharmaceutical Ingredient",
+      "value": "Itraconazole"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Antifungal"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Pharmaceutical Pellets"
+    },
+    {
+      "label": "Available Strengths",
+      "value": "20%, 22%, 40%, 44%"
+    },
+    {
+      "label": "Pharmacopoeial References",
+      "value": "USP / BP / IP"
+    },
+    {
+      "label": "Intended Application",
+      "value": "Oral pharmaceutical formulations"
+    }
+  ],
+
+  "formulationConsiderations": [
+    {
+      "title": "Solubility",
+      "description": "Itraconazole has limited aqueous solubility, making solubility and dissolution important formulation considerations."
+    },
+    {
+      "title": "Dissolution Behaviour",
+      "description": "Its pH-dependent dissolution behaviour is an important factor during oral formulation development."
+    },
+    {
+      "title": "Formulation Stability",
+      "description": "Physical and chemical stability are important considerations when developing and evaluating itraconazole formulations."
+    },
+    {
+      "title": "Multiparticulate Delivery",
+      "description": "Pellet-based dosage systems offer a multiparticulate platform for oral pharmaceutical formulation development."
+    }
+  ],
+
+  "seo": {
+    "title": "Itraconazole Pellets 20%, 22%, 40%, 44% | GPT Pharmaceuticals",
+    "description": "Explore GPT Pharmaceuticals' Itraconazole Pellets in 20%, 22%, 40% and 44% strengths, with USP, BP and IP references. Contact us for pharmaceutical product enquiries."
+  },
+
+  "relatedProducts": [
+    "omeprazole-pellets",
+    "esomeprazole-pellets",
+    "lansoprazole-pellets"
+  ]
+}

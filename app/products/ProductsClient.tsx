@@ -11,6 +11,7 @@ const products = [
   {
     id: 1,
     name: "Pancreatin Pellets",
+    slug: "pancreatin-pellets",
     pharmacopoeia: "USP/EP",
     strength: "Not specified",
     category: "Digestive Enzyme",
@@ -19,6 +20,7 @@ const products = [
   {
     id: 2,
     name: "Itraconazole Pellets",
+    slug: "itraconazole-pellets",
     pharmacopoeia: "USP/BP/IP",
     strength: "20%, 22%, 40%, 44%",
     category: "Anti Fungal",
@@ -27,6 +29,7 @@ const products = [
   {
     id: 3,
     name: "Tamsulosin HCl SR Pellets",
+    slug: "tamsulosin-hcl-sr-pellets",
     pharmacopoeia: "USP/IH",
     strength: "0.16%, 0.2%",
     category: "Prostatic Hypertrophy",
@@ -35,6 +38,7 @@ const products = [
   {
     id: 4,
     name: "Mesalamine Retard Granules (Pellets)",
+    slug: "mesalamine-retard-granules",
     pharmacopoeia: "IH",
     strength: "90%, 95%",
     category: "Ulcerative Colitis",
@@ -43,6 +47,7 @@ const products = [
   {
     id: 5,
     name: "Mebeverine HCl SR Pellets",
+    slug: "mebeverine-hcl-sr-pellets",
     pharmacopoeia: "IH",
     strength: "60%, 80%",
     category: "Anti spasmodics",
@@ -51,6 +56,7 @@ const products = [
   {
     id: 6,
     name: "Venlafaxine HCl SR Pellets",
+    slug: "venlafaxine-hcl-sr-pellets",
     pharmacopoeia: "USP",
     strength: "33%",
     category: "Anti Depressant",
@@ -59,6 +65,7 @@ const products = [
   {
     id: 7,
     name: "Duloxetine Pellets",
+    slug: "duloxetine-pellets",
     pharmacopoeia: "USP/IH",
     strength: "17%, 20%",
     category: "Anti Depressant",
@@ -67,6 +74,7 @@ const products = [
   {
     id: 8,
     name: "Omeprazole Pellets",
+    slug: "omeprazole-pellets",
     pharmacopoeia: "USP/BP/IP",
     strength: "8.5%, 22.5%",
     category: "Anti Ulcer",
@@ -75,6 +83,7 @@ const products = [
   {
     id: 9,
     name: "Esomeprazole Pellets",
+    slug: "esomeprazole-pellets",
     pharmacopoeia: "USP/BP/IP",
     strength: "22.5%, 24%",
     category: "Anti Ulcer",
@@ -83,6 +92,7 @@ const products = [
   {
     id: 10,
     name: "Lansoprazole Pellets",
+    slug: "lansoprazole-pellets",
     pharmacopoeia: "USP/BP/IP",
     strength: "8.5%",
     category: "Anti Ulcer",
@@ -91,6 +101,7 @@ const products = [
   {
     id: 11,
     name: "Pantoprazole Pellets",
+    slug: "pantoprazole-pellets",
     pharmacopoeia: "USP/BP/IP",
     strength: "15%, 30%",
     category: "Anti Ulcer",
@@ -99,6 +110,7 @@ const products = [
   {
     id: 12,
     name: "Rabeprazole Pellets",
+    slug: "rabeprazole-pellets",
     pharmacopoeia: "USP/BP/IP",
     strength: "15%",
     category: "Anti Ulcer",
@@ -107,6 +119,7 @@ const products = [
   {
     id: 13,
     name: "Folic Acid Pellets",
+    slug: "folic-acid-pellets",
     pharmacopoeia: "IH",
     strength: "0.5%",
     category: "Minerals & Vitamins",
@@ -115,6 +128,7 @@ const products = [
   {
     id: 14,
     name: "Dried Ferrous Sulphate Pellets",
+    slug: "dried-ferrous-sulphate-pellets",
     pharmacopoeia: "IH",
     strength: "55%",
     category: "Minerals & Vitamins",
@@ -123,6 +137,7 @@ const products = [
   {
     id: 15,
     name: "Diclofenac Sodium SR Pellets",
+    slug: "diclofenac-sodium-sr-pellets",
     pharmacopoeia: "IH",
     strength: "32%, 33%",
     category: "Anti inflammatory",
@@ -131,6 +146,7 @@ const products = [
   {
     id: 16,
     name: "Orlistat Pellets",
+    slug: "orlistat-pellets",
     pharmacopoeia: "USP/IH",
     strength: "50%",
     category: "Anti Obesity",
@@ -139,6 +155,7 @@ const products = [
   {
     id: 17,
     name: "Aspirin Pellets",
+    slug: "aspirin-pellets",
     pharmacopoeia: "IH",
     strength: "45%, 60%",
     category: "Anti inflammatory",
@@ -147,6 +164,7 @@ const products = [
   {
     id: 18,
     name: "Phenazopyridine HCl DC Granules",
+    slug: "phenazopyridine-hcl-dc-granules",
     pharmacopoeia: "USP",
     strength: "68%",
     category: "Urinary Analgesic",
@@ -277,7 +295,7 @@ export default function ProductsClient() {
             </p>
 
             <div className={styles.heroMeta}>
-              <span>17 PRODUCT LISTINGS</span>
+              <span>18 PRODUCT LISTINGS</span>
               <span>HYDERABAD, INDIA</span>
             </div>
           </div>
@@ -367,12 +385,21 @@ export default function ProductsClient() {
                   </div>
                 </div>
 
-                <Link
-                  href={`/contact?product=${encodeURIComponent(product.name)}`}
-                  className={styles.enquiryLink}
-                >
-                  Enquire about product <span>↗</span>
-                </Link>
+                <div className={styles.productActions}>
+                  <Link
+                    href={`/products/${product.slug}`}
+                    className={styles.enquiryLink}
+                  >
+                    View product details <span>↗</span>
+                  </Link>
+
+                  <Link
+                    href={`/contact?product=${encodeURIComponent(product.name)}`}
+                    className={styles.enquiryLink}
+                  >
+                    Enquire about product <span>↗</span>
+                  </Link>
+                </div>
               </article>
             ))}
           </div>

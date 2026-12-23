@@ -1,0 +1,715 @@
+
+.qualityPage {
+  --navy: #101b4b;
+  --blue: #1727f5;
+  --slate: #63747a;
+  --ice: #eaf0ff;
+  --white: #ffffff;
+  color: var(--navy);
+  background: var(--white);
+  overflow: hidden;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  min-height: 680px;
+  height: calc(100vh - 80px);
+  max-height: 850px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #101b4b;
+}
+
+.heroImage {
+  position: absolute;
+  inset: 0;
+  background-image: url("/quality/quality-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.02);
+  animation: qualityZoom 18s ease-in-out infinite alternate;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 17, 48, 0.94) 0%,
+      rgba(8, 17, 48, 0.76) 48%,
+      rgba(8, 17, 48, 0.22) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(8, 17, 48, 0.45),
+      transparent 45%
+    );
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  width: min(1180px, 88%);
+  margin: 0 auto;
+  padding-top: 20px;
+  color: var(--white);
+  animation: contentReveal 0.9s ease both;
+}
+
+.heroEyebrow,
+.eyebrow {
+  display: block;
+  color: #7189ff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.19em;
+  line-height: 1.6;
+}
+
+.heroContent h1 {
+  margin: 28px 0 22px;
+  max-width: 850px;
+  font-size: clamp(48px, 6.5vw, 88px);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -0.055em;
+}
+
+.heroContent h1 span {
+  color: #aabaff;
+}
+
+.heroContent p {
+  max-width: 590px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.heroButton,
+.closingButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 26px;
+  padding: 16px 22px;
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.heroButton:hover,
+.closingButton:hover {
+  background: #3040ff;
+  transform: translateY(-3px);
+}
+
+.heroBottom {
+  position: absolute;
+  z-index: 2;
+  bottom: 28px;
+  left: 6%;
+  right: 6%;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+}
+
+@keyframes qualityZoom {
+  from {
+    transform: scale(1.02);
+  }
+  to {
+    transform: scale(1.09);
+  }
+}
+
+@keyframes contentReveal {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* INTRODUCTION */
+
+.intro {
+  width: min(1180px, 88%);
+  margin: 0 auto;
+  padding: 120px 0;
+  display: grid;
+  grid-template-columns: 0.7fr 1.8fr;
+  gap: 70px;
+}
+
+.introLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--slate);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.introLabel span:first-child {
+  color: var(--blue);
+  font-size: 15px;
+}
+
+.introContent h2,
+.sectionHeading h2,
+.certificationHeading h2 {
+  margin: 0 0 24px;
+  color: var(--navy);
+  font-size: clamp(34px, 4.2vw, 54px);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -0.045em;
+}
+
+.introContent h2 span,
+.sectionHeading h2 span,
+.certificationHeading h2 span {
+  color: var(--blue);
+}
+
+.introContent p {
+  max-width: 760px;
+  color: var(--slate);
+  font-size: 15px;
+  line-height: 1.95;
+}
+
+/* SHARED CONTAINER */
+
+.sectionContainer {
+  width: min(1180px, 88%);
+  margin: 0 auto;
+}
+
+/* QUALITY PRINCIPLES */
+
+.principlesSection {
+  padding: 105px 0 120px;
+  background: #f5f7fc;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 55px;
+}
+
+.sectionHeading h2 {
+  max-width: 650px;
+  margin-top: 18px;
+  margin-bottom: 0;
+}
+
+.sectionHeading > p {
+  max-width: 360px;
+  margin: 0 0 5px;
+  color: var(--slate);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.principlesList {
+  border-top: 1px solid rgba(16, 27, 75, 0.17);
+}
+
+.principleRow {
+  display: grid;
+  grid-template-columns: 90px 1fr 35px;
+  align-items: center;
+  gap: 25px;
+  padding: 30px 12px;
+  border-bottom: 1px solid rgba(16, 27, 75, 0.17);
+  transition: padding 0.3s ease, background 0.3s ease;
+}
+
+.principleRow:hover {
+  padding-left: 24px;
+  padding-right: 24px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.principleNumber {
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.principleContent h3 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.principleContent p {
+  max-width: 650px;
+  margin: 0;
+  color: var(--slate);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.principleArrow {
+  justify-self: end;
+  color: var(--blue);
+  font-size: 21px;
+  transition: transform 0.3s ease;
+}
+
+.principleRow:hover .principleArrow {
+  transform: translate(4px, -4px);
+}
+
+/* QUALITY ASSURANCE */
+
+.assuranceSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 570px;
+  background: white;
+}
+
+.assuranceVisual,
+.controlVisual {
+  position: relative;
+  min-height: 570px;
+  overflow: hidden;
+  background: var(--ice);
+}
+
+.assuranceImage,
+.controlImage {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.8s ease;
+}
+
+.assuranceImage {
+  background-image: url("/quality/quality-assurance.jpg");
+}
+
+.assuranceVisual:hover .assuranceImage,
+.controlVisual:hover .controlImage {
+  transform: scale(1.04);
+}
+
+.imageCaption {
+  position: absolute;
+  bottom: 25px;
+  left: 30px;
+  z-index: 2;
+  padding: 11px 14px;
+  color: white;
+  background: rgba(16, 27, 75, 0.78);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.assuranceContent,
+.controlContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 85px clamp(35px, 7vw, 110px);
+}
+
+.assuranceContent h2,
+.controlContent h2 {
+  margin: 22px 0;
+  color: var(--navy);
+  font-size: clamp(34px, 4vw, 49px);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -0.045em;
+}
+
+.assuranceContent h2 span,
+.controlContent h2 span {
+  color: var(--blue);
+}
+
+.assuranceContent > p,
+.controlContent > p {
+  color: var(--slate);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.assuranceStatement {
+  margin-top: 30px;
+  padding: 22px 0 0;
+  border-top: 1px solid rgba(16, 27, 75, 0.16);
+}
+
+.assuranceStatement span {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+}
+
+.assuranceStatement strong {
+  color: var(--navy);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* QUALITY CONTROL */
+
+.controlSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 570px;
+  background: #f5f7fc;
+}
+
+.controlImage {
+  background-image: url("/quality/quality-control.jpg");
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  width: fit-content;
+  margin-top: 25px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.textLink span {
+  transition: transform 0.3s ease;
+}
+
+.textLink:hover span {
+  transform: translate(4px, -4px);
+}
+
+/* CERTIFICATIONS */
+
+.certificationSection {
+  padding: 120px 0;
+  background: white;
+}
+
+.certificationHeading {
+  max-width: 780px;
+  margin-bottom: 60px;
+}
+
+.certificationHeading h2 {
+  margin-top: 20px;
+}
+
+.certificationHeading > p {
+  max-width: 680px;
+  color: var(--slate);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.certificationList {
+  border-top: 1px solid rgba(16, 27, 75, 0.16);
+}
+
+.certificationRow {
+  display: grid;
+  grid-template-columns: 55px 150px 1fr 30px;
+  align-items: center;
+  gap: 30px;
+  padding: 35px 12px;
+  border-bottom: 1px solid rgba(16, 27, 75, 0.16);
+  transition: background 0.3s ease, padding 0.3s ease;
+}
+
+.certificationRow:hover {
+  background: #f7f9ff;
+  padding-left: 22px;
+  padding-right: 22px;
+}
+
+.certificationNumber {
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.certificationIdentity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 65px;
+  padding: 12px;
+  border: 1px solid rgba(16, 27, 75, 0.13);
+  color: var(--navy);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.certificationInfo h3 {
+  margin: 0 0 9px;
+  color: var(--navy);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.certificationInfo p {
+  margin: 0 0 12px;
+  color: var(--slate);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.certificationInfo small {
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  line-height: 1.6;
+}
+
+.certificationArrow {
+  justify-self: end;
+  color: var(--blue);
+  font-size: 20px;
+}
+
+.certificationDisclaimer {
+  max-width: 850px;
+  margin: 30px 0 0;
+  padding-left: 16px;
+  border-left: 2px solid var(--blue);
+  color: var(--slate);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* CLOSING */
+
+.closing {
+  padding: 110px 6%;
+  text-align: center;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(64, 91, 255, 0.25),
+      transparent 55%
+    ),
+    #101b4b;
+  color: white;
+}
+
+.closing .eyebrow {
+  color: #aabaff;
+}
+
+.closing h2 {
+  margin: 25px auto 18px;
+  color: white;
+  font-size: clamp(34px, 5vw, 61px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.closing h2 span {
+  color: #aabaff;
+}
+
+.closing > p {
+  max-width: 570px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.closingButton {
+  margin-top: 32px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 85px 0;
+  }
+
+  .sectionHeading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .assuranceContent,
+  .controlContent {
+    padding: 65px 35px;
+  }
+
+  .certificationRow {
+    grid-template-columns: 35px 110px 1fr 20px;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero {
+    min-height: 610px;
+    height: 78vh;
+  }
+
+  .heroContent {
+    width: 88%;
+  }
+
+  .heroContent h1 {
+    font-size: clamp(43px, 11vw, 62px);
+  }
+
+  .heroContent p {
+    font-size: 14px;
+  }
+
+  .heroBottom {
+    left: 6%;
+    right: 6%;
+    bottom: 20px;
+    gap: 15px;
+    font-size: 8px;
+    letter-spacing: 0.1em;
+  }
+
+  .intro {
+    padding: 75px 0;
+  }
+
+  .principlesSection,
+  .certificationSection {
+    padding: 75px 0;
+  }
+
+  .principleRow {
+    grid-template-columns: 35px 1fr 20px;
+    gap: 12px;
+    padding: 24px 4px;
+  }
+
+  .principleContent h3 {
+    font-size: 17px;
+  }
+
+  .principleContent p {
+    font-size: 12px;
+  }
+
+  .assuranceSection,
+  .controlSection {
+    grid-template-columns: 1fr;
+  }
+
+  .assuranceVisual,
+  .controlVisual {
+    min-height: 330px;
+  }
+
+  .assuranceContent,
+  .controlContent {
+    padding: 65px 6%;
+  }
+
+  .controlContent {
+    order: 1;
+  }
+
+  .controlVisual {
+    order: 2;
+  }
+
+  .certificationRow {
+    grid-template-columns: 30px 1fr 20px;
+    gap: 12px;
+    padding: 25px 4px;
+  }
+
+  .certificationIdentity {
+    grid-column: 2;
+    grid-row: 1;
+    justify-content: flex-start;
+    width: fit-content;
+    min-height: 42px;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .certificationNumber {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .certificationInfo {
+    grid-column: 2 / 4;
+    grid-row: 2;
+  }
+
+  .certificationArrow {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .certificationInfo h3 {
+    font-size: 16px;
+  }
+
+  .closing {
+    padding: 80px 6%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroImage {
+    animation: none;
+  }
+
+  .principleRow,
+  .principleArrow,
+  .assuranceImage,
+  .controlImage,
+  .heroButton,
+  .closingButton {
+    transition: none;
+  }
+}

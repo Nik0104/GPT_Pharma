@@ -1,0 +1,75 @@
+{
+  "id": "dexlansoprazole-ddr-pellets",
+  "name": "Dexlansoprazole DDR Pellets",
+  "slug": "dexlansoprazole-ddr-pellets",
+  "category": "Anti Ulcer",
+  "portfolioStatus": "Under Development",
+  "availability": "Under Development",
+  "hero": {
+    "eyebrow": "DUAL DELAYED-RELEASE DEVELOPMENT",
+    "title": "Dexlansoprazole DDR Pellets",
+    "subtitle": "Dual delayed-release pellet formulation under development for oral pharmaceutical applications."
+  },
+  "overview": "Dexlansoprazole is a proton pump inhibitor (PPI) used in the management of acid-related gastrointestinal conditions. It is the R-enantiomer of lansoprazole and acts by inhibiting the gastric proton pump responsible for acid secretion. Dexlansoprazole is associated with a dual delayed-release delivery approach, in which two drug-release phases are designed to provide different release timings.",
+  "therapeuticApplication": "Dexlansoprazole is used in pharmaceutical formulations for the management of gastroesophageal reflux disease (GERD) and related acid-associated conditions. Its mechanism of action involves inhibition of the gastric H+/K+-ATPase proton pump.",
+  "formulation": "Dual delayed-release (DDR) formulation development involves designing two distinct release phases. The development of dexlansoprazole dosage forms requires consideration of acid protection, release timing, dissolution behaviour and stability. The exact release architecture and formulation technology for this product should be confirmed through the company's development documentation.",
+  "strengths": [
+    "17%",
+    "20%",
+    "22.5%"
+  ],
+  "pharmacopoeia": [],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Dexlansoprazole DDR Pellets"
+    },
+    {
+      "label": "API",
+      "value": "Dexlansoprazole"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Proton Pump Inhibitor"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Dual Delayed-Release Pellets"
+    },
+    {
+      "label": "Development Strengths",
+      "value": "17%, 20%, 22.5%"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Under Development"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Dual Release Design",
+      "description": "The dual delayed-release approach involves evaluating two separate release phases within the intended oral dosage formulation."
+    },
+    {
+      "title": "Acid Protection",
+      "description": "Protection of the acid-sensitive active ingredient is an important consideration in oral formulation development."
+    },
+    {
+      "title": "Dissolution Performance",
+      "description": "Dissolution testing is required to evaluate the timing and characteristics of the intended release phases."
+    },
+    {
+      "title": "Stability",
+      "description": "Moisture, temperature and formulation compatibility should be evaluated throughout development and storage."
+    }
+  ],
+  "seo": {
+    "title": "Dexlansoprazole DDR Pellets | GPT Pharmaceuticals",
+    "description": "Explore Dexlansoprazole Dual Delayed-Release Pellets in 17%, 20% and 22.5% strengths, currently under development at GPT Pharmaceuticals."
+  },
+  "relatedProducts": [
+    "lansoprazole-pellets",
+    "omeprazole-pellets",
+    "rabeprazole-pellets"
+  ]
+}

@@ -32,86 +32,76 @@ const productCategories = [
 const specializations = [
   {
     number: "01",
-    title: "PELLET TECHNOLOGY",
+    title: "PELLETIZATION",
     short: "Pharmaceutical Pellets",
   },
   {
     number: "02",
-    title: "GRANULATION TECHNOLOGY",
-    short: "Direct-Compressible (DC) Granules",
+    title: "DIRECT-COMPRESSIBLE GRANULATION",
+    short: "DC Granules",
   },
   {
     number: "03",
-    title: "FORMULATION TECHNOLOGY",
+    title: "TASTE MASKING",
     short: "Taste Masking Technologies",
-  },
-];
-
-const strengths = [
-  {
-    number: "01",
-    title: "Manufacturing Expertise",
-    description:
-      "More than 17 years of pharmaceutical industry experience.",
-  },
-  {
-    number: "02",
-    title: "Specialized Manufacturing",
-    description:
-      "Focused capabilities in pellets, granules and formulation intermediates.",
-  },
-  {
-    number: "03",
-    title: "Advanced Drug Delivery",
-    description:
-      "Expertise in modified-release oral dosage forms and formulation development.",
   },
   {
     number: "04",
-    title: "Dedicated Infrastructure",
-    description:
-      "Four production modules supporting specialized manufacturing requirements.",
+    title: "TABLETS",
+    short: "Tablet Dosage Forms",
   },
   {
     number: "05",
-    title: "Flexible Production",
-    description:
-      "Production capabilities designed to address different business requirements.",
-  },
-  {
-    number: "06",
-    title: "Global Supply",
-    description:
-      "Domestic and international pharmaceutical business capabilities.",
+    title: "FORMULATION DEVELOPMENT",
+    short: "Formulation Development Capabilities",
   },
 ];
 
+// 
+
+
+
 const qualityItems = [
   {
-    title: "WHO-GMP Certification",
+    number: "01",
+    title: "USFDA Approved",
+    description:
+      "Approved manufacturing module exclusively for Phenazopyridine HCl DC Granules (68%).",
+    image: "/certificates/usfda-approved.jpg",
+  },
+  {
+    number: "02",
+    title: "GMP Certified",
+    description:
+      "Manufacturing quality standards supported by GMP certification.",
+    image: "/certificates/gmp-certified.jpg",
+  },
+  {
+    number: "03",
+    title: "WHO-GMP Certified",
     description:
       "Applicable to select pellet formulations.",
-  },
-  {
-    title: "USFDA-Approved Manufacturing Module",
-    description:
-      "Exclusively for Phenazopyridine HCl DC Granules (68%).",
-  },
-  {
-    title: "Quality & Compliance",
-    description:
-      "Commitment to cGMP practices and applicable regulatory requirements.",
+    image: "/certificates/who-gmp-certified.jpg",
   },
 ];
 
 const galleryCategories = [
-  "Manufacturing Facility",
-  "Pellet Manufacturing",
-  "Granulation",
-  "Production Machinery",
-  "Quality Control Laboratory",
-  "Analytical Equipment",
-  "Research & Development",
+  {
+    title: "Granulation",
+    image: "/images/capabilities/granulation.jpeg",
+  },
+  {
+    title: "Production Machinery",
+    image: "/images/capabilities/production.jpeg",
+  },
+  {
+    title: "Quality Control Laboratory",
+    image: "/images/capabilities/quality-control.png",
+  },
+  {
+    title: "Analytical Equipment",
+    image: "/images/capabilities/r&d.jpeg",
+  },
 ];
 
 export default function Home() {
@@ -376,7 +366,7 @@ export default function Home() {
             06. WHY GPT PHARMA
         ================================= */}
 
-        <section className={styles.whySection}>
+        {/* <section className={styles.whySection}>
           <div className={styles.sectionContainer}>
             <div className={styles.whyIntro}>
               <span className={styles.eyebrow}>
@@ -411,7 +401,7 @@ export default function Home() {
               ))}
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* =================================
             07. QUALITY & CERTIFICATIONS
@@ -442,8 +432,9 @@ export default function Home() {
                     0{index + 1}
                   </span>
 
-                  <div className={styles.qualitySymbol}>+</div>
-
+                    <div className={styles.qualityLogo}>
+                      <img src={item.image} alt={item.title} />
+                    </div>
                   <h3>{item.title}</h3>
                   <p>{item.description}</p>
                 </article>
@@ -485,29 +476,30 @@ export default function Home() {
             </div>
 
             <div className={styles.galleryGrid}>
-              {galleryCategories.map((category, index) => (
+              {galleryCategories.map((item, index) => (
                 <Link
                   href="/capabilities"
                   className={styles.galleryCard}
-                  key={category}
+                  key={item.title}
                 >
                   <div className={styles.galleryVisual}>
+                    <img
+                      src={item.image}
+                      alt={`${item.title} at GPT Pharmaceuticals`}
+                      className={styles.galleryImage}
+                    />
+
                     <span className={styles.galleryIndex}>
                       0{index + 1}
                     </span>
 
                     <span className={styles.galleryPlus}>↗</span>
-
-                    <div className={styles.galleryPlaceholder}>
-                      GPT PHARMACEUTICAL
-                    </div>
                   </div>
 
-                  <h3>{category}</h3>
+                  <h3>{item.title}</h3>
                 </Link>
               ))}
             </div>
-
             <p className={styles.galleryNote}>
               Facility photographs and equipment images will be added
               from the official GPT Pharma image collection.
@@ -562,7 +554,7 @@ export default function Home() {
             10. NEWS & UPDATES
         ================================= */}
 
-        <section className={styles.newsSection}>
+        {/* <section className={styles.newsSection}>
           <div className={styles.sectionContainer}>
             <div className={styles.sectionHeading}>
               <div>
@@ -585,7 +577,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* =================================
             FOOTER

@@ -1,0 +1,62 @@
+
+{
+  "id": 11,
+  "name": "Pantoprazole Pellets",
+  "slug": "pantoprazole-pellets",
+  "category": "Anti Ulcer",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "GASTRO-RESISTANT PHARMACEUTICAL PELLETS",
+    "title": "Pantoprazole Pellets",
+    "subtitle": "Multiparticulate formulation for gastro-resistant oral pharmaceutical applications."
+  },
+  "overview": {
+    "heading": "Understanding Pantoprazole Pellets",
+    "description": "Pantoprazole is a proton pump inhibitor used in the management of acid-related gastrointestinal conditions. It works by inhibiting the gastric proton pump responsible for the final step of acid secretion. Pantoprazole is acid-sensitive, and oral formulations require appropriate protection from gastric conditions. Pellet-based systems provide a multiparticulate platform for developing gastro-resistant dosage forms."
+  },
+  "therapeuticApplication": {
+    "heading": "Application in Acid-Related Disorders",
+    "description": "Pantoprazole is used in the treatment of gastroesophageal reflux disease, erosive esophagitis and other disorders involving excessive gastric acid production. Its action reduces gastric acid secretion by inhibiting the hydrogen-potassium ATPase enzyme system in gastric parietal cells."
+  },
+  "formulation": {
+    "heading": "Gastro-Resistant Pellet Technology",
+    "description": "Pantoprazole formulation development considers acid protection, chemical stability and the intended dissolution profile. Gastro-resistant pellet systems may incorporate functional coating layers to protect the active ingredient during gastric transit. The specific formulation technology, coating composition and manufacturing process used for GPT Pharmaceuticals' product require technical confirmation."
+  },
+  "strengths": ["15%", "30%"],
+  "pharmacopoeia": ["USP", "BP", "IP"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Pantoprazole"},
+    {"label": "Dosage Form", "value": "Pharmaceutical Pellets"},
+    {"label": "Therapeutic Category", "value": "Anti Ulcer / Proton Pump Inhibitor"},
+    {"label": "Available Strengths", "value": "15%, 30%"},
+    {"label": "Pharmacopoeial References", "value": "USP / BP / IP"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Acid Sensitivity",
+      "description": "Protection against acidic gastric conditions is an important consideration in pantoprazole formulation development."
+    },
+    {
+      "title": "Gastro-Resistant Release",
+      "description": "Functional coating approaches may be considered to support the intended release characteristics."
+    },
+    {
+      "title": "Chemical Stability",
+      "description": "Stability and compatibility assessments are important for maintaining product quality."
+    },
+    {
+      "title": "Dissolution Evaluation",
+      "description": "Dissolution testing helps assess release behaviour under specified test conditions."
+    }
+  ],
+  "seo": {
+    "title": "Pantoprazole Pellets 15% and 30% | GPT Pharmaceuticals",
+    "description": "Explore Pantoprazole Pellets in 15% and 30% strengths from GPT Pharmaceuticals, with USP, BP and IP pharmacopoeial references."
+  },
+  "relatedProducts": [
+    "omeprazole-pellets",
+    "esomeprazole-pellets",
+    "lansoprazole-pellets"
+  ]
+}

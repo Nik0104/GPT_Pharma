@@ -1,0 +1,83 @@
+{
+  "id": "phenazopyridine-hcl-dc-granules",
+  "name": "Phenazopyridine HCl DC Granules",
+  "slug": "phenazopyridine-hcl-dc-granules",
+  "category": "Urinary Analgesic",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "DIRECT-COMPRESSIBLE GRANULES",
+    "title": "Phenazopyridine HCl DC Granules",
+    "subtitle": "Direct-compressible granule formulation for pharmaceutical oral solid dosage applications."
+  },
+  "overview": "Phenazopyridine hydrochloride is a urinary tract analgesic used for its local symptomatic pain-relieving effect within the urinary tract. It is used in pharmaceutical formulations intended to relieve discomfort associated with urinary tract irritation. Direct-compressible granules provide a formulation intermediate intended for incorporation into suitable tablet manufacturing processes.",
+  "therapeuticApplication": "Phenazopyridine hydrochloride is used for symptomatic relief of urinary tract discomfort, including pain, burning and irritation. Its action is primarily associated with a local analgesic effect on the urinary tract mucosa.",
+  "formulation": "Direct-compressible granules are developed as pharmaceutical intermediates for incorporation into tablet manufacturing processes. Relevant formulation considerations include flow properties, compressibility, content uniformity and compatibility with other tablet ingredients. The precise composition and manufacturing specifications should be established using the company's approved technical documentation.",
+  "strengths": [
+    "68%"
+  ],
+  "pharmacopoeia": [
+    "USP"
+  ],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Phenazopyridine HCl DC Granules"
+    },
+    {
+      "label": "API",
+      "value": "Phenazopyridine Hydrochloride"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Urinary Tract Analgesic"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Direct-Compressible Granules"
+    },
+    {
+      "label": "Available Strength",
+      "value": "68%"
+    },
+    {
+      "label": "Pharmacopoeial Reference",
+      "value": "USP"
+    },
+    {
+      "label": "Regulatory Information",
+      "value": "USDMF"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Available"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Flow Properties",
+      "description": "Granule flow characteristics are important for consistent handling and processing during tablet manufacturing."
+    },
+    {
+      "title": "Compressibility",
+      "description": "Compression behaviour is an important parameter when evaluating direct-compressible pharmaceutical intermediates."
+    },
+    {
+      "title": "Content Uniformity",
+      "description": "Uniform distribution of the active ingredient is important for consistent pharmaceutical dosage units."
+    },
+    {
+      "title": "Process Compatibility",
+      "description": "Granule characteristics should be evaluated for compatibility with the intended tablet compression process."
+    }
+  ],
+  "seo": {
+    "title": "Phenazopyridine HCl DC Granules 68% | GPT Pharmaceuticals",
+    "description": "Discover Phenazopyridine HCl Direct-Compressible Granules 68% from GPT Pharmaceuticals, with USP reference and USDMF information."
+  },
+  "relatedProducts": [
+    "folic-acid-pellets",
+    "dried-ferrous-sulphate-pellets",
+    "diclofenac-sodium-sr-pellets"
+  ]
+}

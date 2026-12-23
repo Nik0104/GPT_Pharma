@@ -1,0 +1,61 @@
+
+{
+  "id": 5,
+  "name": "Mebeverine HCl SR Pellets",
+  "slug": "mebeverine-hcl-sr-pellets",
+  "category": "Antispasmodic",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "SUSTAINED-RELEASE PELLET FORMULATION",
+    "title": "Mebeverine HCl SR Pellets",
+    "subtitle": "Sustained-release pellet formulation for oral antispasmodic dosage applications."
+  },
+  "overview": {
+    "heading": "Understanding Mebeverine HCl SR Pellets",
+    "description": "Mebeverine hydrochloride is an antispasmodic agent used to relieve smooth muscle spasms in the gastrointestinal tract. Sustained-release pellet formulations provide a multiparticulate approach to incorporating mebeverine into oral dosage forms. Formulation design considers the intended release profile and the physical and chemical characteristics of the active ingredient."
+  },
+  "therapeuticApplication": {
+    "heading": "Antispasmodic Applications",
+    "description": "Mebeverine is used for symptomatic relief of gastrointestinal smooth muscle spasms, including symptoms associated with irritable bowel syndrome. Its antispasmodic action helps relax intestinal smooth muscle. It is not intended to treat the underlying cause of every condition associated with abdominal discomfort."
+  },
+  "formulation": {
+    "heading": "Sustained-Release Pellet Technology",
+    "description": "Sustained-release pellet systems are designed to influence the rate at which an active ingredient is released from an oral dosage form. Multiparticulate systems offer flexibility in formulation development, with release behaviour depending on the formulation design and functional components used."
+  },
+  "strengths": ["60%", "80%"],
+  "pharmacopoeia": ["IH"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Mebeverine Hydrochloride"},
+    {"label": "Dosage Form", "value": "Sustained-Release Pellets"},
+    {"label": "Therapeutic Category", "value": "Antispasmodic"},
+    {"label": "Available Strengths", "value": "60%, 80%"},
+    {"label": "Pharmacopoeial Reference", "value": "IH"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Release Profile",
+      "description": "The intended sustained-release profile is a key consideration in developing oral mebeverine formulations."
+    },
+    {
+      "title": "Multiparticulate Design",
+      "description": "Pellet systems provide multiple discrete units within an oral dosage form."
+    },
+    {
+      "title": "Dissolution Evaluation",
+      "description": "Dissolution testing helps characterize the release behaviour of sustained-release formulations."
+    },
+    {
+      "title": "Manufacturing Consistency",
+      "description": "Control of formulation and process parameters supports reproducible product characteristics."
+    }
+  ],
+  "seo": {
+    "title": "Mebeverine HCl SR Pellets | GPT Pharmaceuticals",
+    "description": "Discover Mebeverine HCl Sustained-Release Pellets in 60% and 80% strengths from GPT Pharmaceuticals."
+  },
+  "relatedProducts": [
+    "tamsulosin-hcl-sr-pellets",
+    "venlafaxine-hcl-sr-pellets"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "diclofenac-potassium-sr-pellets",
+  "name": "Diclofenac Potassium SR Pellets",
+  "slug": "diclofenac-potassium-sr-pellets",
+  "category": "Anti inflammatory",
+  "portfolioStatus": "Under Development",
+  "availability": "Under Development",
+  "hero": {
+    "eyebrow": "SUSTAINED-RELEASE DEVELOPMENT",
+    "title": "Diclofenac Potassium SR Pellets",
+    "subtitle": "Sustained-release pellet formulation under development for oral pharmaceutical applications."
+  },
+  "overview": "Diclofenac potassium is a non-steroidal anti-inflammatory drug (NSAID) used for its analgesic and anti-inflammatory properties. It acts through inhibition of cyclooxygenase enzymes, reducing the production of prostaglandins involved in pain and inflammation. Sustained-release pellet development provides a multiparticulate approach for exploring controlled drug-release characteristics in oral dosage forms.",
+  "therapeuticApplication": "Diclofenac potassium is used in pharmaceutical formulations for the management of pain and inflammatory conditions. Its pharmacological action involves inhibition of prostaglandin synthesis through cyclooxygenase inhibition.",
+  "formulation": "Sustained-release formulation development involves evaluation of drug-release characteristics, dissolution behaviour, ingredient distribution and stability. The formulation design must be assessed against the intended release profile and dosage form requirements. Specific release mechanisms and performance parameters remain subject to product development and validation.",
+  "strengths": [
+    "30%"
+  ],
+  "pharmacopoeia": [],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Diclofenac Potassium SR Pellets"
+    },
+    {
+      "label": "API",
+      "value": "Diclofenac Potassium"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Non-Steroidal Anti-Inflammatory Drug"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Sustained-Release Pellets"
+    },
+    {
+      "label": "Development Strength",
+      "value": "30%"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Under Development"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Release Profile",
+      "description": "Development requires evaluation of the intended sustained-release characteristics over the target period."
+    },
+    {
+      "title": "Dissolution Behaviour",
+      "description": "Dissolution assessment is important for evaluating release characteristics and formulation consistency."
+    },
+    {
+      "title": "Content Uniformity",
+      "description": "Uniform API distribution is an important consideration in the development of multiparticulate dosage forms."
+    },
+    {
+      "title": "Stability Evaluation",
+      "description": "Physical and chemical stability should be assessed during formulation development and storage studies."
+    }
+  ],
+  "seo": {
+    "title": "Diclofenac Potassium SR Pellets 30% | GPT Pharmaceuticals",
+    "description": "Explore Diclofenac Potassium Sustained-Release Pellets 30%, currently under development at GPT Pharmaceuticals."
+  },
+  "relatedProducts": [
+    "diclofenac-sodium-sr-pellets",
+    "aspirin-pellets",
+    "mebeverine-hcl-sr-pellets"
+  ]
+}

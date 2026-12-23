@@ -1,0 +1,73 @@
+{
+  "id": "propiverine-hcl-pellets",
+  "name": "Propiverine HCl Pellets",
+  "slug": "propiverine-hcl-pellets",
+  "category": "Urological",
+  "portfolioStatus": "Under Development",
+  "availability": "Under Development",
+  "hero": {
+    "eyebrow": "UROLOGICAL FORMULATION DEVELOPMENT",
+    "title": "Propiverine HCl Pellets",
+    "subtitle": "Pharmaceutical pellet formulation under development for oral dosage applications."
+  },
+  "overview": "Propiverine hydrochloride is an antimuscarinic agent used in pharmaceutical formulations for the management of overactive bladder symptoms. Its pharmacological activity involves reducing involuntary bladder muscle contractions through antimuscarinic action, along with additional smooth-muscle effects. Pellet-based formulation development provides a multiparticulate platform for oral dosage applications.",
+  "therapeuticApplication": "Propiverine hydrochloride is used in pharmaceutical formulations intended for the management of overactive bladder symptoms, including urinary urgency, frequency and urge incontinence. Its mechanism involves antimuscarinic activity that reduces involuntary detrusor muscle contractions.",
+  "formulation": "Propiverine hydrochloride pellet development requires consideration of API distribution, formulation stability, dissolution behaviour and the intended release characteristics. The final formulation approach should be evaluated according to the target dosage form and development requirements. Specific release technology and formulation performance remain subject to product development.",
+  "strengths": [
+    "11%"
+  ],
+  "pharmacopoeia": [],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Propiverine HCl Pellets"
+    },
+    {
+      "label": "API",
+      "value": "Propiverine Hydrochloride"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Antimuscarinic Agent"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Pellets"
+    },
+    {
+      "label": "Development Strength",
+      "value": "11%"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Under Development"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Content Uniformity",
+      "description": "Consistent distribution of the active ingredient is an important consideration in multiparticulate formulation development."
+    },
+    {
+      "title": "Dissolution Behaviour",
+      "description": "Dissolution characteristics should be evaluated against the intended oral dosage application."
+    },
+    {
+      "title": "Formulation Stability",
+      "description": "Physical and chemical stability should be assessed throughout processing and storage."
+    },
+    {
+      "title": "Dosage Form Compatibility",
+      "description": "Pellet characteristics should be evaluated for compatibility with the intended final oral dosage form."
+    }
+  ],
+  "seo": {
+    "title": "Propiverine HCl Pellets 11% | GPT Pharmaceuticals",
+    "description": "Discover Propiverine HCl Pellets 11%, currently under development at GPT Pharmaceuticals for oral pharmaceutical formulation applications."
+  },
+  "relatedProducts": [
+    "tamsulosin-hcl-sr-pellets",
+    "mebeverine-hcl-sr-pellets",
+    "venlafaxine-hcl-sr-pellets"
+  ]
+}

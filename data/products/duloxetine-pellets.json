@@ -1,0 +1,62 @@
+
+{
+  "id": 7,
+  "name": "Duloxetine Pellets",
+  "slug": "duloxetine-pellets",
+  "category": "Antidepressant",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Under Compilation",
+  "hero": {
+    "eyebrow": "SPECIALIZED PHARMACEUTICAL PELLETS",
+    "title": "Duloxetine Pellets",
+    "subtitle": "Multiparticulate pharmaceutical formulation for oral delayed-release dosage applications."
+  },
+  "overview": {
+    "heading": "Understanding Duloxetine Pellets",
+    "description": "Duloxetine is a serotonin-norepinephrine reuptake inhibitor (SNRI) used in the treatment of major depressive disorder, generalized anxiety disorder and certain pain conditions. Duloxetine is sensitive to acidic conditions, making protection during gastrointestinal transit an important consideration in oral formulation development. Pellet-based dosage systems provide a multiparticulate platform for developing oral formulations."
+  },
+  "therapeuticApplication": {
+    "heading": "Therapeutic Applications",
+    "description": "Duloxetine is used in the management of major depressive disorder, generalized anxiety disorder, diabetic peripheral neuropathic pain and other approved indications. Its pharmacological action involves inhibition of serotonin and norepinephrine reuptake. The intended therapeutic application depends on the approved product labelling and dosage form."
+  },
+  "formulation": {
+    "heading": "Delayed-Release Formulation Considerations",
+    "description": "Duloxetine is acid-sensitive and is commonly formulated in delayed-release oral dosage forms to protect the active ingredient from gastric conditions. Multiparticulate pellet systems may incorporate functional coating layers to influence drug release. The specific coating composition and manufacturing process for GPT Pharmaceuticals' product require technical confirmation."
+  },
+  "strengths": ["17%", "20%"],
+  "pharmacopoeia": ["USP", "IH"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Duloxetine"},
+    {"label": "Dosage Form", "value": "Pharmaceutical Pellets"},
+    {"label": "Therapeutic Category", "value": "Antidepressant"},
+    {"label": "Available Strengths", "value": "17%, 20%"},
+    {"label": "Pharmacopoeial References", "value": "USP / IH"},
+    {"label": "Documentation Status", "value": "Under Compilation"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Acid Sensitivity",
+      "description": "Protection from acidic gastric conditions is an important consideration in duloxetine oral formulation development."
+    },
+    {
+      "title": "Delayed Release",
+      "description": "Release design is considered to support the intended gastrointestinal delivery characteristics."
+    },
+    {
+      "title": "Coating Performance",
+      "description": "Functional coating systems may be evaluated for their role in protecting the active ingredient and controlling release."
+    },
+    {
+      "title": "Stability",
+      "description": "Chemical stability and compatibility with formulation components are important development considerations."
+    }
+  ],
+  "seo": {
+    "title": "Duloxetine Pellets 17% and 20% | GPT Pharmaceuticals",
+    "description": "Explore Duloxetine Pellets in 17% and 20% strengths from GPT Pharmaceuticals, with USP and IH references for pharmaceutical formulation applications."
+  },
+  "relatedProducts": [
+    "venlafaxine-hcl-sr-pellets",
+    "itraconazole-pellets"
+  ]
+}

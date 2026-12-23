@@ -1,0 +1,80 @@
+{
+  "id": "orlistat-pellets",
+  "name": "Orlistat Pellets",
+  "slug": "orlistat-pellets",
+  "category": "Anti Obesity",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "LIPASE INHIBITOR FORMULATION",
+    "title": "Orlistat Pellets",
+    "subtitle": "Pellet-based pharmaceutical ingredient for oral dosage formulation applications."
+  },
+  "overview": "Orlistat is a gastrointestinal lipase inhibitor used in pharmaceutical formulations for weight-management applications. It acts locally within the gastrointestinal tract by inhibiting gastric and pancreatic lipases, reducing the breakdown and absorption of dietary fats. Orlistat is a poorly water-soluble compound, making solubility, dissolution and formulation performance important considerations during pharmaceutical development.",
+  "therapeuticApplication": "Orlistat acts by inhibiting gastrointestinal lipases responsible for the digestion of dietary triglycerides. This reduces the hydrolysis of dietary fats into absorbable components. Its pharmacological action occurs primarily within the gastrointestinal tract.",
+  "formulation": "Orlistat formulation development requires consideration of its low aqueous solubility, physical properties and compatibility with formulation components. Pellet-based systems provide a multiparticulate format for incorporation into suitable oral dosage forms. Formulation development should evaluate content uniformity, dissolution behaviour and stability. Specific formulation technologies and performance characteristics should be confirmed through the company's technical documentation.",
+  "strengths": [
+    "50%"
+  ],
+  "pharmacopoeia": [
+    "USP",
+    "IH"
+  ],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Orlistat Pellets"
+    },
+    {
+      "label": "API",
+      "value": "Orlistat"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Gastrointestinal Lipase Inhibitor"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Pellets"
+    },
+    {
+      "label": "Available Strength",
+      "value": "50%"
+    },
+    {
+      "label": "Pharmacopoeial References",
+      "value": "USP / IH"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Available"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Low Aqueous Solubility",
+      "description": "Orlistat has low aqueous solubility, making solubility and dissolution behaviour important formulation development considerations."
+    },
+    {
+      "title": "Content Uniformity",
+      "description": "Consistent distribution of the active ingredient is important in the development of multiparticulate oral dosage forms."
+    },
+    {
+      "title": "Physical Stability",
+      "description": "Physical properties and compatibility with formulation components should be assessed during development and storage."
+    },
+    {
+      "title": "Dissolution Evaluation",
+      "description": "Dissolution testing helps evaluate the drug-release characteristics of the developed oral formulation."
+    }
+  ],
+  "seo": {
+    "title": "Orlistat Pellets 50% | GPT Pharmaceuticals",
+    "description": "Discover Orlistat Pellets 50% from GPT Pharmaceuticals for pharmaceutical oral dosage formulation applications. USP and IH references."
+  },
+  "relatedProducts": [
+    "itraconazole-pellets",
+    "duloxetine-pellets",
+    "diclofenac-sodium-sr-pellets"
+  ]
+}

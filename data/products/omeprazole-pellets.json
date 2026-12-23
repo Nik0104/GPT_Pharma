@@ -1,0 +1,62 @@
+
+{
+  "id": 8,
+  "name": "Omeprazole Pellets",
+  "slug": "omeprazole-pellets",
+  "category": "Anti Ulcer",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "GASTRO-RESISTANT PHARMACEUTICAL PELLETS",
+    "title": "Omeprazole Pellets",
+    "subtitle": "Specialized oral pellet formulation for acid-sensitive proton pump inhibitor applications."
+  },
+  "overview": {
+    "heading": "Understanding Omeprazole Pellets",
+    "description": "Omeprazole is a proton pump inhibitor (PPI) used in the management of acid-related gastrointestinal conditions. It reduces gastric acid secretion by inhibiting the hydrogen-potassium ATPase enzyme system in gastric parietal cells. As omeprazole is acid-labile, protection against gastric acidity is a central consideration in developing oral dosage formulations. Pellet-based systems provide a multiparticulate platform for gastro-resistant oral formulations."
+  },
+  "therapeuticApplication": {
+    "heading": "Application in Acid-Related Disorders",
+    "description": "Omeprazole is used in the treatment of gastroesophageal reflux disease, peptic ulcer disease and other conditions involving excessive gastric acid secretion. It may also be used in combination treatment regimens for Helicobacter pylori infection, according to approved clinical indications. Its therapeutic action involves suppression of gastric acid production."
+  },
+  "formulation": {
+    "heading": "Gastro-Resistant Formulation Design",
+    "description": "Omeprazole requires protection from acidic gastric conditions to preserve the active ingredient before its intended release. Gastro-resistant pellet formulations commonly use protective and enteric functional layers. Formulation development considers coating integrity, dissolution behaviour, stability and compatibility between formulation components. The specific technology used in GPT Pharmaceuticals' product requires technical confirmation."
+  },
+  "strengths": ["8.5%", "22.5%"],
+  "pharmacopoeia": ["USP", "BP", "IP"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Omeprazole"},
+    {"label": "Dosage Form", "value": "Pharmaceutical Pellets"},
+    {"label": "Therapeutic Category", "value": "Anti Ulcer / Proton Pump Inhibitor"},
+    {"label": "Available Strengths", "value": "8.5%, 22.5%"},
+    {"label": "Pharmacopoeial References", "value": "USP / BP / IP"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Acid Protection",
+      "description": "Protection against gastric acidity is essential to the development of gastro-resistant omeprazole formulations."
+    },
+    {
+      "title": "Enteric Release",
+      "description": "Functional enteric systems are commonly considered to support release beyond the acidic stomach environment."
+    },
+    {
+      "title": "Coating Integrity",
+      "description": "Coating uniformity and integrity are important considerations in gastro-resistant pellet development."
+    },
+    {
+      "title": "Dissolution Behaviour",
+      "description": "Dissolution evaluation helps characterize the product's performance under defined gastrointestinal pH conditions."
+    }
+  ],
+  "seo": {
+    "title": "Omeprazole Pellets 8.5% and 22.5% | GPT Pharmaceuticals",
+    "description": "Discover Omeprazole Pellets in 8.5% and 22.5% strengths from GPT Pharmaceuticals, with USP, BP and IP pharmacopoeial references."
+  },
+  "relatedProducts": [
+    "esomeprazole-pellets",
+    "lansoprazole-pellets",
+    "pantoprazole-pellets"
+  ]
+}

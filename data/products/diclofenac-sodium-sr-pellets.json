@@ -1,0 +1,80 @@
+{
+  "id": "diclofenac-sodium-sr-pellets",
+  "name": "Diclofenac Sodium SR Pellets",
+  "slug": "diclofenac-sodium-sr-pellets",
+  "category": "Anti inflammatory",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "SUSTAINED-RELEASE FORMULATION",
+    "title": "Diclofenac Sodium SR Pellets",
+    "subtitle": "Sustained-release pellet formulation for pharmaceutical oral dosage applications."
+  },
+  "overview": "Diclofenac sodium is a non-steroidal anti-inflammatory drug (NSAID) used in pharmaceutical formulations for the management of pain and inflammation. It acts primarily through inhibition of cyclooxygenase enzymes, reducing the synthesis of prostaglandins involved in inflammatory processes. Sustained-release pellet systems provide a multiparticulate platform for developing oral formulations with controlled drug-release characteristics.",
+  "therapeuticApplication": "Diclofenac sodium is used in pharmaceutical products intended for the management of inflammatory conditions and associated pain. Its pharmacological activity is associated with inhibition of prostaglandin synthesis through cyclooxygenase inhibition.",
+  "formulation": "Sustained-release diclofenac sodium pellet development involves consideration of release control, dissolution behaviour, drug distribution and formulation stability. The release profile is influenced by the formulation design and manufacturing approach. Specific release mechanisms, excipients and dissolution performance should be confirmed through the product's technical documentation.",
+  "strengths": [
+    "32%",
+    "33%"
+  ],
+  "pharmacopoeia": [
+    "IH"
+  ],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Diclofenac Sodium SR Pellets"
+    },
+    {
+      "label": "API",
+      "value": "Diclofenac Sodium"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Non-Steroidal Anti-Inflammatory Drug"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Sustained-Release Pellets"
+    },
+    {
+      "label": "Available Strengths",
+      "value": "32%, 33%"
+    },
+    {
+      "label": "Pharmacopoeial Reference",
+      "value": "IH"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Available"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Release Control",
+      "description": "Sustained-release formulation development requires evaluation of the intended drug-release profile over the specified period."
+    },
+    {
+      "title": "Dissolution Behaviour",
+      "description": "Dissolution testing is important for assessing the release characteristics and consistency of sustained-release pellet formulations."
+    },
+    {
+      "title": "Content Uniformity",
+      "description": "Uniform API distribution is an important consideration for maintaining consistency across multiparticulate dosage units."
+    },
+    {
+      "title": "Formulation Stability",
+      "description": "Physical and chemical stability should be evaluated throughout processing and storage."
+    }
+  ],
+  "seo": {
+    "title": "Diclofenac Sodium SR Pellets 32% & 33% | GPT Pharmaceuticals",
+    "description": "Explore Diclofenac Sodium Sustained-Release Pellets in 32% and 33% strengths from GPT Pharmaceuticals for oral pharmaceutical formulation applications."
+  },
+  "relatedProducts": [
+    "mebeverine-hcl-sr-pellets",
+    "tamsulosin-hcl-sr-pellets",
+    "venlafaxine-hcl-sr-pellets"
+  ]
+}

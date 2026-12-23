@@ -998,17 +998,21 @@
   font-size: 10px;
 }
 
-.qualitySymbol {
-  width: 43px;
-  height: 43px;
-  margin: 28px 0 23px;
+.qualityLogo {
+  width: 100%;
+  height: 105px;
+  margin: 24px 0;
   display: flex;
   align-items: center;
-  justify-content: center;
-  background: #EAF0FF;
-  color: #1727F5;
-  font-size: 28px;
-  font-weight: 300;
+  justify-content: flex-start;
+}
+
+.qualityLogo img {
+  max-width: 170px;
+  max-height: 100px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
 }
 
 .qualityCard h3 {
@@ -1587,7 +1591,7 @@
   }
 
   .specializationCard {
-    min-height: 310px;
+    min-height: auto;
   }
 
   .categoryGrid {

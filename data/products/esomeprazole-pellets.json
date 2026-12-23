@@ -1,0 +1,62 @@
+
+{
+  "id": 9,
+  "name": "Esomeprazole Pellets",
+  "slug": "esomeprazole-pellets",
+  "category": "Anti Ulcer",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "GASTRO-RESISTANT PHARMACEUTICAL PELLETS",
+    "title": "Esomeprazole Pellets",
+    "subtitle": "Multiparticulate formulation for gastro-resistant oral pharmaceutical dosage applications."
+  },
+  "overview": {
+    "heading": "Understanding Esomeprazole Pellets",
+    "description": "Esomeprazole is the S-enantiomer of omeprazole and belongs to the proton pump inhibitor class. It is used to manage acid-related gastrointestinal disorders by reducing gastric acid secretion. Like other proton pump inhibitors, esomeprazole is acid-sensitive, requiring appropriate formulation considerations for oral delivery. Pellet-based dosage forms provide a multiparticulate platform for gastro-resistant formulation development."
+  },
+  "therapeuticApplication": {
+    "heading": "Application in Gastrointestinal Therapy",
+    "description": "Esomeprazole is used in the treatment of gastroesophageal reflux disease, erosive esophagitis and other acid-related gastrointestinal conditions. It may also be included in combination regimens for Helicobacter pylori eradication where clinically appropriate. Its pharmacological action involves inhibition of the gastric proton pump."
+  },
+  "formulation": {
+    "heading": "Gastro-Resistant Pellet Formulation",
+    "description": "Esomeprazole formulation development requires attention to acid protection, release behaviour and chemical stability. Gastro-resistant pellet systems may use functional coating layers to protect the active ingredient in the stomach and support release under suitable intestinal conditions. Specific coating materials and release characteristics of GPT Pharmaceuticals' product remain subject to technical confirmation."
+  },
+  "strengths": ["22.5%", "24%"],
+  "pharmacopoeia": ["USP", "BP", "IP"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Esomeprazole"},
+    {"label": "Dosage Form", "value": "Pharmaceutical Pellets"},
+    {"label": "Therapeutic Category", "value": "Anti Ulcer / Proton Pump Inhibitor"},
+    {"label": "Available Strengths", "value": "22.5%, 24%"},
+    {"label": "Pharmacopoeial References", "value": "USP / BP / IP"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Acid-Labile Nature",
+      "description": "Esomeprazole requires appropriate protection from acidic conditions during oral delivery."
+    },
+    {
+      "title": "Gastro-Resistant Design",
+      "description": "Enteric formulation approaches are commonly considered for protecting acid-sensitive proton pump inhibitors."
+    },
+    {
+      "title": "Chemical Stability",
+      "description": "Stability and compatibility are important when selecting formulation components and processing conditions."
+    },
+    {
+      "title": "Release Characteristics",
+      "description": "Dissolution behaviour is evaluated to understand release under specified gastrointestinal conditions."
+    }
+  ],
+  "seo": {
+    "title": "Esomeprazole Pellets 22.5% and 24% | GPT Pharmaceuticals",
+    "description": "Explore Esomeprazole Pellets in 22.5% and 24% strengths from GPT Pharmaceuticals, with USP, BP and IP pharmacopoeial references."
+  },
+  "relatedProducts": [
+    "omeprazole-pellets",
+    "lansoprazole-pellets",
+    "pantoprazole-pellets"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "folic-acid-pellets",
+  "name": "Folic Acid Pellets",
+  "slug": "folic-acid-pellets",
+  "category": "Minerals & Vitamins",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "VITAMIN FORMULATION",
+    "title": "Folic Acid Pellets",
+    "subtitle": "Pellet-based pharmaceutical ingredient for oral vitamin and nutritional formulation applications."
+  },
+  "overview": "Folic acid, also known as Vitamin B9, is a water-soluble vitamin involved in essential biological processes, including DNA synthesis, cell division and the formation of red blood cells. It is widely used as an active pharmaceutical ingredient in oral vitamin supplements and pharmaceutical formulations. Pellet-based delivery provides a multiparticulate format for incorporation into suitable oral dosage forms.",
+  "therapeuticApplication": "Folic acid is used in pharmaceutical and nutritional formulations to support normal folate levels. It plays an important role in nucleotide synthesis, cellular growth and red blood cell formation. It is incorporated into a range of oral dosage forms, including tablets and capsules.",
+  "formulation": "Folic acid pellet formulation requires consideration of content uniformity, ingredient stability and compatibility with other formulation components. Environmental conditions, including moisture, light and temperature, may be relevant during processing and storage. The final formulation approach should be evaluated according to the intended dosage form and product requirements.",
+  "strengths": [
+    "0.5%"
+  ],
+  "pharmacopoeia": [
+    "IH"
+  ],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Folic Acid Pellets"
+    },
+    {
+      "label": "API",
+      "value": "Folic Acid"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Vitamin B9"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Pellets"
+    },
+    {
+      "label": "Available Strength",
+      "value": "0.5%"
+    },
+    {
+      "label": "Pharmacopoeial Reference",
+      "value": "IH"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Available"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Content Uniformity",
+      "description": "Uniform distribution of folic acid is an important consideration when developing multiparticulate oral formulations."
+    },
+    {
+      "title": "Ingredient Stability",
+      "description": "Light, moisture and temperature conditions should be considered during processing, handling and storage."
+    },
+    {
+      "title": "Compatibility",
+      "description": "Compatibility with other active ingredients and excipients should be evaluated for combination formulations."
+    },
+    {
+      "title": "Dosage Form Integration",
+      "description": "Pellet characteristics should be considered when incorporating the ingredient into capsules or other suitable oral dosage forms."
+    }
+  ],
+  "seo": {
+    "title": "Folic Acid Pellets 0.5% | GPT Pharmaceuticals",
+    "description": "Discover Folic Acid Pellets 0.5% from GPT Pharmaceuticals for pharmaceutical and nutritional oral formulation applications."
+  },
+  "relatedProducts": [
+    "dried-ferrous-sulphate-pellets",
+    "pancreatin-pellets",
+    "omeprazole-pellets"
+  ]
+}

@@ -1,0 +1,61 @@
+
+{
+  "id": 1,
+  "name": "Pancreatin Pellets",
+  "slug": "pancreatin-pellets",
+  "category": "Digestive Enzyme",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "SPECIALIZED PHARMACEUTICAL PELLETS",
+    "title": "Pancreatin Pellets",
+    "subtitle": "Enzyme-based pharmaceutical pellet formulations for oral digestive enzyme applications."
+  },
+  "overview": {
+    "heading": "Understanding Pancreatin Pellets",
+    "description": "Pancreatin is a mixture of digestive enzymes, principally lipase, amylase and protease, that support the digestion of fats, carbohydrates and proteins. Pancreatin Pellets are multiparticulate pharmaceutical formulations intended for incorporation into oral dosage forms. Formulation design is particularly important because digestive enzymes are proteins that can be sensitive to acidic conditions and environmental factors."
+  },
+  "therapeuticApplication": {
+    "heading": "Digestive Enzyme Applications",
+    "description": "Pancreatin preparations are used in pancreatic enzyme replacement therapy for people with pancreatic exocrine insufficiency. The enzyme components support the breakdown of dietary fats, proteins and carbohydrates during digestion. Product performance depends on enzyme activity, formulation characteristics and appropriate protection through the gastrointestinal tract."
+  },
+  "formulation": {
+    "heading": "Enzyme Protection & Formulation",
+    "description": "Formulation development for pancreatin requires consideration of enzyme activity, moisture sensitivity, stability and exposure to gastric acidity. Enteric protection is an important consideration in many oral pancreatin dosage forms. The specific coating technology and enzyme activity specifications for this product require confirmation from GPT Pharmaceuticals."
+  },
+  "strengths": [],
+  "pharmacopoeia": ["USP", "EP"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Pancreatin"},
+    {"label": "Dosage Form", "value": "Pharmaceutical Pellets"},
+    {"label": "Therapeutic Category", "value": "Digestive Enzyme"},
+    {"label": "Pharmacopoeial References", "value": "USP / EP"},
+    {"label": "Available Strength", "value": "To be confirmed"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Enzyme Activity",
+      "description": "Lipase, amylase and protease activity are important parameters in evaluating pancreatin preparations."
+    },
+    {
+      "title": "Acid Protection",
+      "description": "Protection against gastric acidity is an important consideration for oral digestive enzyme formulations."
+    },
+    {
+      "title": "Moisture Sensitivity",
+      "description": "Moisture exposure and storage conditions can influence enzyme stability and activity."
+    },
+    {
+      "title": "Product Stability",
+      "description": "Appropriate formulation and packaging considerations are important for maintaining enzyme quality throughout shelf life."
+    }
+  ],
+  "seo": {
+    "title": "Pancreatin Pellets | USP and EP | GPT Pharmaceuticals",
+    "description": "Explore GPT Pharmaceuticals' Pancreatin Pellets for oral digestive enzyme formulations, with USP and EP pharmacopoeial references."
+  },
+  "relatedProducts": [
+    "itraconazole-pellets",
+    "tamsulosin-hcl-sr-pellets"
+  ]
+}

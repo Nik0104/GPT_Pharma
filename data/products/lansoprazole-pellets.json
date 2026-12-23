@@ -1,0 +1,62 @@
+
+{
+  "id": 10,
+  "name": "Lansoprazole Pellets",
+  "slug": "lansoprazole-pellets",
+  "category": "Anti Ulcer",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Available",
+  "hero": {
+    "eyebrow": "GASTRO-RESISTANT PHARMACEUTICAL PELLETS",
+    "title": "Lansoprazole Pellets",
+    "subtitle": "Specialized pellet formulation for oral proton pump inhibitor dosage applications."
+  },
+  "overview": {
+    "heading": "Understanding Lansoprazole Pellets",
+    "description": "Lansoprazole is a proton pump inhibitor used to reduce gastric acid secretion in the treatment of acid-related gastrointestinal disorders. It is an acid-sensitive compound, making protection from gastric conditions an important aspect of oral formulation development. Multiparticulate pellet systems offer a platform for developing gastro-resistant dosage forms."
+  },
+  "therapeuticApplication": {
+    "heading": "Therapeutic Applications",
+    "description": "Lansoprazole is used in the management of gastroesophageal reflux disease, erosive esophagitis, peptic ulcer disease and other conditions associated with gastric acid secretion. Its pharmacological action involves inhibition of the gastric hydrogen-potassium ATPase enzyme system."
+  },
+  "formulation": {
+    "heading": "Gastro-Resistant Formulation Considerations",
+    "description": "Oral lansoprazole formulations require attention to acid protection, stability and drug release characteristics. Pellet-based gastro-resistant systems can be designed with functional layers to protect the active ingredient before release. The exact formulation architecture and manufacturing process for GPT Pharmaceuticals' product require confirmation."
+  },
+  "strengths": ["8.5%"],
+  "pharmacopoeia": ["USP", "BP", "IP"],
+  "technicalInformation": [
+    {"label": "Active Ingredient", "value": "Lansoprazole"},
+    {"label": "Dosage Form", "value": "Pharmaceutical Pellets"},
+    {"label": "Therapeutic Category", "value": "Anti Ulcer / Proton Pump Inhibitor"},
+    {"label": "Available Strength", "value": "8.5%"},
+    {"label": "Pharmacopoeial References", "value": "USP / BP / IP"}
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Acid Protection",
+      "description": "Protection against gastric acidity is a key consideration for lansoprazole oral dosage forms."
+    },
+    {
+      "title": "Enteric Coating",
+      "description": "Enteric coating approaches are commonly used in the development of gastro-resistant lansoprazole formulations."
+    },
+    {
+      "title": "Stability",
+      "description": "Chemical stability and compatibility with formulation materials are important development parameters."
+    },
+    {
+      "title": "Dissolution Profile",
+      "description": "Dissolution evaluation supports characterization of drug release under defined testing conditions."
+    }
+  ],
+  "seo": {
+    "title": "Lansoprazole Pellets 8.5% | GPT Pharmaceuticals",
+    "description": "Discover Lansoprazole Pellets 8.5% from GPT Pharmaceuticals, with USP, BP and IP pharmacopoeial references."
+  },
+  "relatedProducts": [
+    "omeprazole-pellets",
+    "esomeprazole-pellets",
+    "pantoprazole-pellets"
+  ]
+}

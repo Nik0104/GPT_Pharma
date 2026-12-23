@@ -1,0 +1,80 @@
+{
+  "id": "aspirin-pellets",
+  "name": "Aspirin Pellets",
+  "slug": "aspirin-pellets",
+  "category": "Anti inflammatory",
+  "portfolioStatus": "Current Portfolio",
+  "availability": "Under Compilation",
+  "hero": {
+    "eyebrow": "ANTI-INFLAMMATORY FORMULATION",
+    "title": "Aspirin Pellets",
+    "subtitle": "Pellet-based pharmaceutical ingredient for oral dosage formulation applications."
+  },
+  "overview": "Aspirin, also known as acetylsalicylic acid, is a non-steroidal anti-inflammatory drug (NSAID) with analgesic, antipyretic and antiplatelet properties. Its pharmacological activity is primarily associated with the inhibition of cyclooxygenase enzymes and the resulting reduction in prostaglandin and thromboxane synthesis. Aspirin pellets provide a multiparticulate format for incorporation into suitable oral pharmaceutical dosage forms.",
+  "therapeuticApplication": "Aspirin is used in pharmaceutical formulations for its analgesic, antipyretic, anti-inflammatory and antiplatelet effects. Its action involves irreversible inhibition of cyclooxygenase enzymes, affecting prostaglandin and thromboxane production.",
+  "formulation": "Aspirin is susceptible to hydrolysis in the presence of moisture. Formulation development therefore requires consideration of moisture control, ingredient compatibility and stability throughout processing and storage. Pellet-based formulations may be designed for incorporation into different oral dosage forms, depending on the intended release characteristics.",
+  "strengths": [
+    "45%",
+    "60%"
+  ],
+  "pharmacopoeia": [
+    "IH"
+  ],
+  "technicalInformation": [
+    {
+      "label": "Product Name",
+      "value": "Aspirin Pellets"
+    },
+    {
+      "label": "API",
+      "value": "Acetylsalicylic Acid"
+    },
+    {
+      "label": "Therapeutic Category",
+      "value": "Non-Steroidal Anti-Inflammatory Drug"
+    },
+    {
+      "label": "Dosage Form",
+      "value": "Pellets"
+    },
+    {
+      "label": "Available Strengths",
+      "value": "45%, 60%"
+    },
+    {
+      "label": "Pharmacopoeial Reference",
+      "value": "IH"
+    },
+    {
+      "label": "Portfolio Status",
+      "value": "Under Compilation"
+    }
+  ],
+  "formulationConsiderations": [
+    {
+      "title": "Moisture Sensitivity",
+      "description": "Aspirin can undergo hydrolysis in the presence of moisture, making moisture management important during formulation and storage."
+    },
+    {
+      "title": "Chemical Stability",
+      "description": "Environmental conditions and compatibility with formulation components should be evaluated to support product stability."
+    },
+    {
+      "title": "Content Uniformity",
+      "description": "Consistent distribution of the active ingredient is an important consideration in multiparticulate dosage forms."
+    },
+    {
+      "title": "Release Characteristics",
+      "description": "The intended release profile and dissolution behaviour should be evaluated according to the target oral dosage application."
+    }
+  ],
+  "seo": {
+    "title": "Aspirin Pellets 45% & 60% | GPT Pharmaceuticals",
+    "description": "Explore Aspirin Pellets in 45% and 60% strengths from GPT Pharmaceuticals for pharmaceutical oral dosage formulation applications."
+  },
+  "relatedProducts": [
+    "diclofenac-sodium-sr-pellets",
+    "mebeverine-hcl-sr-pellets",
+    "diclofenac-potassium-sr-pellets"
+  ]
+}
