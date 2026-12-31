@@ -311,7 +311,7 @@
 }
 
 .assuranceImage {
-  background-image: url("/quality/quality-assurance.jpg");
+  background-image: url("/qa1.png");
 }
 
 .assuranceVisual:hover .assuranceImage,
@@ -393,7 +393,7 @@
 }
 
 .controlImage {
-  background-image: url("/quality/quality-control.jpg");
+  background-image: url("/qc1.jpeg");
 }
 
 .textLink {

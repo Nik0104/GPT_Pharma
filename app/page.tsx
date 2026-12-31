@@ -5,7 +5,7 @@ import styles from "./home.module.css";
 
 const HERO_HEADLINE = [
   "Global Pharmaceutical Solutions.",
-  "Built on Manufacturing expertise.",
+  "Driven by Manufacturing Expertise.",
 ];
 
 const achievements = [
@@ -116,7 +116,7 @@ export default function Home() {
         ================================= */}
 
         <section className={styles.hero}>
-          <div className={styles.heroBackground}>
+          {/* <div className={styles.heroBackground}>
             <div className={styles.heroGlow}></div>
             <div className={styles.heroGrid}></div>
 
@@ -138,6 +138,10 @@ export default function Home() {
             <div className={`${styles.particle} ${styles.particleEight}`}></div>
 
             <div className={styles.heroLightTrail}></div>
+          </div> */}
+
+          <div className={styles.heroBackground}>
+            <div className={styles.heroImageOverlay}></div>
           </div>
 
           <div className={styles.heroContent}>

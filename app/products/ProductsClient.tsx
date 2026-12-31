@@ -385,7 +385,7 @@ export default function ProductsClient() {
                   </div>
                 </div>
 
-                <div className={styles.productActions}>
+                {/* <div className={styles.productActions}>
                   <Link
                     href={`/products/${product.slug}`}
                     className={styles.enquiryLink}
@@ -393,6 +393,15 @@ export default function ProductsClient() {
                     View product details <span>↗</span>
                   </Link>
 
+                  <Link
+                    href={`/contact?product=${encodeURIComponent(product.name)}`}
+                    className={styles.enquiryLink}
+                  >
+                    Enquire about product <span>↗</span>
+                  </Link>
+                </div> */}
+
+                <div className={styles.productActions}>
                   <Link
                     href={`/contact?product=${encodeURIComponent(product.name)}`}
                     className={styles.enquiryLink}

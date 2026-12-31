@@ -96,7 +96,7 @@ export default function AboutPage() {
             </span>
 
             <h1>
-              Built on Expertise.
+              Expertise in Every Formulation.
               <br />
               <span>Driven by Innovation.</span>
             </h1>
@@ -160,12 +160,12 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <div className={styles.introImage}>
+          {/* <div className={styles.introImage}>
             <div className={styles.introImageOverlay}>
               <span>GPT PHARMACEUTICALS</span>
               <p>Advancing specialized pharmaceutical manufacturing.</p>
             </div>
-          </div>
+          </div> */}
         </section>
 
         {/* COMPANY JOURNEY */}
@@ -252,7 +252,7 @@ export default function AboutPage() {
         <section className={styles.manufacturingSection}>
           <div className={styles.manufacturingImage}>
             <img
-              src="/about/manufacturing.jpg"
+              src="/gpt-prod1.png"
               alt="GPT Pharma manufacturing infrastructure"
             />
           </div>
@@ -352,7 +352,7 @@ export default function AboutPage() {
 
           <div className={styles.qualityImage}>
             <img
-              src="/about/quality-lab.jpg"
+              src="/gpt-quality1.png"
               alt="Pharmaceutical quality control laboratory"
             />
           </div>
@@ -386,17 +386,23 @@ export default function AboutPage() {
           </div>
 
           <div className={styles.globalVisual}>
-            <div className={`${styles.globalCircle} ${styles.globalCircleOne}`}></div>
+            {/* <div className={`${styles.globalCircle} ${styles.globalCircleOne}`}></div>
             <div className={`${styles.globalCircle} ${styles.globalCircleTwo}`}></div>
-            <div className={`${styles.globalCircle} ${styles.globalCircleThree}`}></div>
-            <div className={styles.globalCore}>
-              <span>GPT</span>
-              <small>PHARMA</small>
+            <div className={`${styles.globalCircle} ${styles.globalCircleThree}`}></div> */}
+            <div className={styles.globalBrand}>
+              <img
+                src="/gpt-pharma.png"
+                alt="GPT Pharmaceuticals logo"
+              />
+
+                <h3>GPT PHARMACEUTICALS</h3>
+
+               <p>A Solution Partner in Healthcare</p>
             </div>
-            <span className={`${styles.globalPoint} ${styles.pointOne}`}></span>
+            {/* <span className={`${styles.globalPoint} ${styles.pointOne}`}></span>
             <span className={`${styles.globalPoint} ${styles.pointTwo}`}></span>
             <span className={`${styles.globalPoint} ${styles.pointThree}`}></span>
-            <span className={`${styles.globalPoint} ${styles.pointFour}`}></span>
+            <span className={`${styles.globalPoint} ${styles.pointFour}`}></span> */}
           </div>
         </section>
 

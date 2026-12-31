@@ -213,16 +213,6 @@
   line-height: 2;
 }
 
-.introImage {
-  position: relative;
-  min-height: 390px;
-  margin-top: 70px;
-  overflow: hidden;
-  background: linear-gradient(90deg, rgba(16, 27, 75, 0.6), transparent),
-  url("/about/company-hero.png") center / cover no-repeat,
-  #eaf0ff;
-}
-
 .introImageOverlay {
   position: absolute;
   bottom: 35px;
@@ -804,33 +794,46 @@
   width: 48%;
   height: 48%;
 }
+.globalVisual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 440px);
+  min-height: 350px;
+  margin: 0 auto;
+}
 
-.globalCore {
+.globalBrand {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 125px;
-  height: 125px;
-  border: 1px solid rgba(155, 183, 255, 0.6);
-  border-radius: 50%;
-  background: radial-gradient(circle, #263c9c, #101b4b);
-  box-shadow: 0 0 60px rgba(23, 39, 245, 0.5);
+  text-align: center;
 }
 
-.globalCore span {
-  font-size: 27px;
+.globalBrand img {
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+  margin-bottom: 22px;
+}
+
+.globalBrand h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 21px;
   font-weight: 800;
-  letter-spacing: 3px;
+  letter-spacing: 1.5px;
+  text-align: center;
 }
 
-.globalCore small {
-  margin-top: 5px;
-  color: #9bb7ff;
-  font-size: 9px;
-  letter-spacing: 3px;
+.globalBrand p {
+  margin: 10px 0 0;
+  color: #a9c2ff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-align: center;
 }
-
 .globalPoint {
   position: absolute;
   width: 9px;

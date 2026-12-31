@@ -5,6 +5,8 @@
   font-family: "Trebuchet MS", sans-serif;
 }
 
+
+
 .hero {
   position: relative;
   min-height: 510px;
@@ -13,25 +15,22 @@
   overflow: hidden;
   padding: 100px 8%;
   background:
-    radial-gradient(ellipse at 85% 25%, rgba(23, 39, 245, 0.22), transparent 35%),
-    linear-gradient(115deg, #08143b 0%, #101b4b 58%, #1727a5 100%);
+    linear-gradient(
+      90deg,
+      #08143b 0%,
+      rgba(8, 20, 59, 0.96) 34%,
+      rgba(8, 20, 59, 0.55) 55%,
+      rgba(8, 20, 59, 0.05) 100%
+    ),
+    url("/pellets.png") right center / auto 100% no-repeat,
+    #08143b;
   color: #ffffff;
 }
 
 .heroGlow {
-  position: absolute;
-  width: 430px;
-  height: 430px;
-  right: 8%;
-  top: 50%;
-  transform: translateY(-50%);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 50%;
-  box-shadow:
-    0 0 0 45px rgba(255, 255, 255, 0.025),
-    0 0 0 90px rgba(255, 255, 255, 0.02);
-  pointer-events: none;
+  display: none;
 }
+
 
 .heroContent {
   position: relative;
@@ -385,7 +384,7 @@
 @media (max-width: 650px) {
   .hero {
     min-height: 440px;
-    padding: 85px 7%;
+    background-position: 58% center;
   }
 
   .hero h1 {
