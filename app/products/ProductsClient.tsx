@@ -116,17 +116,17 @@ const products = [
     category: "Anti Ulcer",
     status: "Under Compilation",
   },
+  // {
+  //   id: 13,
+  //   name: "Folic Acid Pellets",
+  //   slug: "folic-acid-pellets",
+  //   pharmacopoeia: "IH",
+  //   strength: "0.5%",
+  //   category: "Minerals & Vitamins",
+  //   status: "Available",
+  // },
   {
     id: 13,
-    name: "Folic Acid Pellets",
-    slug: "folic-acid-pellets",
-    pharmacopoeia: "IH",
-    strength: "0.5%",
-    category: "Minerals & Vitamins",
-    status: "Available",
-  },
-  {
-    id: 14,
     name: "Dried Ferrous Sulphate Pellets",
     slug: "dried-ferrous-sulphate-pellets",
     pharmacopoeia: "IH",
@@ -135,7 +135,7 @@ const products = [
     status: "Available",
   },
   {
-    id: 15,
+    id: 14,
     name: "Diclofenac Sodium SR Pellets",
     slug: "diclofenac-sodium-sr-pellets",
     pharmacopoeia: "IH",
@@ -144,7 +144,7 @@ const products = [
     status: "Available",
   },
   {
-    id: 16,
+    id: 15,
     name: "Orlistat Pellets",
     slug: "orlistat-pellets",
     pharmacopoeia: "USP/IH",
@@ -153,7 +153,7 @@ const products = [
     status: "Available",
   },
   {
-    id: 17,
+    id: 16,
     name: "Aspirin Pellets",
     slug: "aspirin-pellets",
     pharmacopoeia: "IH",
@@ -162,7 +162,7 @@ const products = [
     status: "Under Compilation",
   },
   {
-    id: 18,
+    id: 17,
     name: "Phenazopyridine HCl DC Granules",
     slug: "phenazopyridine-hcl-dc-granules",
     pharmacopoeia: "USP",
@@ -245,6 +245,13 @@ const developmentProducts = [
     strength: "28.5%, 50%, 55%",
     category: "Anti anginal",
   },
+   {
+    id: 13,
+    name: "Folic Acid Pellets",
+    strength: "0.5%",
+    category: "Minerals & Vitamins",
+  },
+  
 ];
 
 
@@ -355,15 +362,6 @@ export default function ProductsClient() {
                 <div className={styles.cardTop}>
                   <span className={styles.productNumber}>
                     {String(product.id).padStart(2, "0")}
-                  </span>
-                  <span
-                    className={
-                      product.status === "Under Compilation"
-                        ? styles.pendingStatus
-                        : styles.availableStatus
-                    }
-                  >
-                    {product.status}
                   </span>
                 </div>
 

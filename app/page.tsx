@@ -226,7 +226,7 @@ export default function Home() {
                 </div>
 
                 <div className={styles.aboutVisualCaption}>
-                  PHARMACEUTICAL MANUFACTURING
+                  PELLETS AND GRANULES MANUFACTURING
                 </div>
               </div>
             </div>
@@ -440,7 +440,7 @@ export default function Home() {
                       <img src={item.image} alt={item.title} />
                     </div>
                   <h3>{item.title}</h3>
-                  <p>{item.description}</p>
+                  {/* <p>{item.description}</p> */}
                 </article>
               ))}
             </div>
